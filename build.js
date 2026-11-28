@@ -4150,7 +4150,9 @@ const SILOS = [
 ];
 const siloOfCat = cat => SILOS.find(s => s.cat === cat);
 const siloOfId  = id  => siloOfCat(PAGES.find(p => p.id === id).cat);
-const siloPages = silo => PAGES.filter(p => p.cat === silo.cat);
+// House steel exists in English only; keep it out of locale listings so no
+// locale page links to a 404 locale house URL.
+const siloPages = (silo, lang) => PAGES.filter(p => p.cat === silo.cat && (lang === "en" || p.id !== "house"));
 
 /* Primary calculator destination for 301 redirects of each silo */
 const SILO_PRIMARY_CALC = {
@@ -4599,7 +4601,7 @@ function footer(lang){
     : u.disclaimer;
 
   const cols = SILOS.map(s => {
-    const children = siloPages(s);
+    const children = siloPages(s, lang);
     const links = children.map(p => `<li><a href="${pageHref(p, lang)}">${pH1(p, lang)}</a></li>`).join("\n          ");
     return `
       <div class="footer-col">
@@ -4636,7 +4638,7 @@ function footer(lang){
 function renderToolShell(lang, activeCalcId){
   const activePage = PAGES.find(p => p.id === activeCalcId);
   const cats = {};
-  PAGES.forEach(p => (cats[p.cat] ||= []).push(p));
+  PAGES.forEach(p => { if (p.id === "house" && lang !== "en") return; (cats[p.cat] ||= []).push(p); });
   const tabsHtml = Object.entries(cats).map(([cat, items]) => {
     const isCatActive = activeCalcId && items.some(p => p.id === activeCalcId);
     const catTitle = trG(cat, lang);
@@ -4672,9 +4674,11 @@ function renderToolShell(lang, activeCalcId){
 /* scripts block: assets live at root, so sub-dir pages prefix ../ */
 function scripts(lang, calcId){
   const base = lang==="en" ? "" : "../";
+  // EN pages never read window.REBAR_I18N (script.js returns English directly
+  // when LANG==="en"), so skip the 217 KB i18n.js on English pages.
+  const i18nTag = lang==="en" ? "" : `<script src="${base}i18n.js"></script>\n`;
   return `<script>window.PAGE_LANG="${lang}";${calcId?`window.PAGE_CALC="${calcId}";`:""}</script>
-<script src="${base}i18n.js"></script>
-<script src="${base}slugs.js"></script>
+${i18nTag}<script src="${base}slugs.js"></script>
 <script src="${base}script.js"></script>`;
 }
 
@@ -4682,7 +4686,7 @@ function scripts(lang, calcId){
 function relatedGrid(currentId, lang){
   const u = UI[lang];
   const silo = siloOfId(currentId);
-  const siblings = siloPages(silo).filter(p => p.id !== currentId);
+  const siblings = siloPages(silo, lang).filter(p => p.id !== currentId);
   const cards = siblings.map(p =>
     `<a class="rel-card" href="${pageHref(p, lang)}"><b>${pH1(p,lang)}</b><span>${pDesc(p,lang).slice(0,48)}…</span></a>`
   ).join("\n      ");
@@ -4757,6 +4761,32 @@ const TRACKING_HEAD = `<!-- Google tag (gtag.js) -->
     })(window, document, "clarity", "script", "y5pzyawpgn");
 </script>`;
 
+/* ---------- standards references (audit fix 2026-11-28) ---------- */
+/* Bar-weight pages cite the bar standards; detailing/design pages cite the codes. */
+const REFS_WEIGHT = [
+  {name:"ASTM A615/A615M — Standard Specification for Deformed and Plain Carbon-Steel Bars for Concrete Reinforcement", url:"https://www.astm.org/standards/a615.htm"},
+  {name:"BS 4449:2005+A3:2016 — Steel for the reinforcement of concrete", url:"https://landingpage.bsigroup.com/LandingPage/Undated?UPI=000000000000182403"}
+];
+const REFS_DESIGN = [
+  {name:"ACI 318 — Building Code Requirements for Structural Concrete", url:"https://www.concrete.org/topicsinconcrete/318buildingcodeportal.aspx"},
+  {name:"IS 456:2000 — Plain and Reinforced Concrete, Code of Practice", url:"https://standardsbis.bsbedge.com/BIS_Preview.aspx?id=456_2000_AMD5_Reff2021"}
+];
+const REFS_WEIGHT_IDS = new Set(["weight","area","quantity","tonnage","cost","chair","tiewire"]);
+function refsBlock(p){
+  const isWeight = REFS_WEIGHT_IDS.has(p.id);
+  const refs = isWeight ? REFS_WEIGHT : REFS_DESIGN;
+  const note = isWeight
+    ? "Bar weights on this page use the nominal mass per metre from these standards."
+    : "Lap, development and spacing rules on this page follow these codes.";
+  return `<section class="content-block refs">
+    <h2>Standards &amp; references</h2>
+    <p>${note}</p>
+    <ul>
+      ${refs.map(r=>`<li><a href="${r.url}">${r.name}</a></li>`).join("\n      ")}
+    </ul>
+  </section>`;
+}
+
 /* ---------- calculator page ---------- */
 function howToJsonLd(steps){
   return JSON.stringify({"@context":"https://schema.org","@type":"HowTo","name":"How to use","step":steps.map((t,i)=>({"@type":"HowToStep","position":i+1,"text":t.replace(/<[^>]*>/g,"")}))});
@@ -4792,14 +4822,18 @@ ${TRACKING_HEAD}
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>${title}</title>
 <meta name="description" content="${desc}" />
-<meta name="keywords" content="${pKw(p,lang)}" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="${urlFor(lang,curPageSlug)}" />
 ${altLinks('page', p)}
 <meta property="og:title" content="${title}" />
 <meta property="og:description" content="${desc}" />
 <meta property="og:type" content="website" />
-<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"WebApplication",name:h1,applicationCategory:"BusinessApplication",operatingSystem:"All",inLanguage:lang,offers:{"@type":"Offer",price:"0",priceCurrency:"USD"},description:desc})}</script>
+<meta property="og:image" content="https://steelrebarcalculator.com/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://steelrebarcalculator.com/og-image.jpg" />
+<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"WebApplication",name:h1,applicationCategory:"BusinessApplication",operatingSystem:"All",inLanguage:lang,offers:{"@type":"Offer",price:"0",priceCurrency:"USD"},description:desc,author:{"@type":"Person","name":"Jhanzaib"},dateModified:"2026-11-28"})}</script>
 <script type="application/ld+json">${faqJsonLd(faqs)}</script>
 <script type="application/ld+json">${howToJsonLd(pHowto(p,lang))}</script>
 <script type="application/ld+json">${crumbLd}</script>
@@ -4810,7 +4844,7 @@ ${header(lang, 'page', p)}
 ${crumbTrail}
 <section class="hero">
   <div class="wrap">
-    <h1>${h1}</h1>
+    <h1>${h1}</h1>${lang==="en" ? `\n    <p class="byline muted">By <a href="${base}about.html">Jhanzaib</a> · Last updated <time datetime="2026-11-28">28 November 2026</time></p>` : ""}
     <p class="hero-sub">${pIntro(p,lang)}</p>
   </div>
 </section>
@@ -4829,6 +4863,7 @@ ${lang==="en" && p.toc ? p.toc : lc && lc.toc ? lc.toc : ""}
     <p><a href="${homeHref(lang)}#charts">${u.seeChart}</a></p>
   </section>
 ${lang==="en" && p.extra ? `<section class="content-block">${p.extra}</section>` : lc && lc.extra ? `<section class="content-block">${lc.extra}</section>` : ""}
+${lang==="en" ? refsBlock(p) : ""}
 
   <section id="faq" class="content-block">
     <h2>${cleanH1} — ${u.faq}</h2>
@@ -4897,7 +4932,7 @@ function renderSilo(silo, lang){
   const u = UI[lang];
   const homeUrl = homeHref(lang);
   const name = siloName(silo,lang), h1 = siloH1(silo,lang);
-  const pages = siloPages(silo);
+  const pages = siloPages(silo, lang);
   const title = `${h1} | ${HUB_H1[lang]}`;
   const sc = SILO_CONTENT[silo.cat] || {};
   const sces = ((lang === "es" && SILO_ES[silo.cat]) || (lang === "de" && SILO_DE[silo.cat])) || null;
@@ -4968,13 +5003,17 @@ ${TRACKING_HEAD}
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>${title}</title>
 <meta name="description" content="${desc}" />
-<meta name="keywords" content="${name}, ${CALCSWORD[lang]}, rebar calculators" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="${urlFor(lang,curSiloSlug)}" />
 ${altLinks('silo', silo)}
 <meta property="og:title" content="${title}" />
 <meta property="og:description" content="${desc}" />
 <meta property="og:type" content="website" />
+<meta property="og:image" content="https://steelrebarcalculator.com/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://steelrebarcalculator.com/og-image.jpg" />
 <script type="application/ld+json">${crumbLd}</script>
 <script type="application/ld+json">${itemList}</script>
 <script type="application/ld+json">${faqJsonLd(faqs)}</script>
@@ -5045,7 +5084,7 @@ function renderHub(lang){
   const heroSub = (lang === "en") ? "Every rebar question a concrete job throws at you — how much steel a slab needs, what a bar schedule weighs, how long a lap splice has to be — solved by purpose-built calculators. Metric and imperial, IS 456 and ACI, instant results with no signup." : u.heroSub;
 
   const cats = {};
-  PAGES.forEach(p => (cats[p.cat] ||= []).push(p));
+  PAGES.forEach(p => { if (p.id === "house" && lang !== "en") return; (cats[p.cat] ||= []).push(p); });
   const directory = Object.entries(cats).map(([cat, items]) => {
     return `
       <div class="dir-cat">
@@ -5141,7 +5180,6 @@ ${TRACKING_HEAD}
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>${hubMetaTitle}</title>
 <meta name="description" content="${hubMetaDesc}" />
-<meta name="keywords" content="rebar calculator, steel rebar calculator, rebar weight calculator, concrete slab rebar calculator, rebar spacing calculator, rebar cost calculator" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="${urlFor(lang,'index')}" />
 ${altLinks('index', null)}
@@ -5149,7 +5187,12 @@ ${altLinks('index', null)}
 <meta property="og:description" content="${hubMetaDesc}" />
 <meta property="og:url" content="${urlFor(lang, 'index')}" />
 <meta property="og:type" content="website" />
-<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"WebApplication",name:h1,applicationCategory:"BusinessApplication",operatingSystem:"All",inLanguage:lang,offers:{"@type":"Offer",price:"0",priceCurrency:"USD"},description:hubMetaDesc})}</script>
+<meta property="og:image" content="https://steelrebarcalculator.com/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://steelrebarcalculator.com/og-image.jpg" />
+<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"WebApplication",name:h1,applicationCategory:"BusinessApplication",operatingSystem:"All",inLanguage:lang,offers:{"@type":"Offer",price:"0",priceCurrency:"USD"},description:hubMetaDesc,author:{"@type":"Person","name":"Jhanzaib"},dateModified:"2026-11-28"})}</script>
 <script type="application/ld+json">${faqJsonLd(hubFaqs)}</script>
 <link rel="stylesheet" href="${base}styles.css" />
 </head>
@@ -5238,6 +5281,9 @@ const slugMapByLang = {};
 LANGS.forEach(l => {
   slugMapByLang[l.code] = {};
   PAGES.forEach(p => {
+    // House steel exists in English only; keep it out of locale maps so the
+    // auto-redirect never sends a browser to a 404 locale house page.
+    if (p.id === "house" && l.code !== "en") return;
     slugMapByLang[l.code][p.id] = pageSlug(p, l.code);
   });
 });
@@ -5365,6 +5411,7 @@ STANDALONE_PAGES.forEach(p => {
 /* Write vercel.json with cleanUrls and 301 redirects */
 const vercelConfig = {
   cleanUrls: true,
+  trailingSlash: false,
   headers: [
     {
       source: "/(.*sitemap.*\\.(?:xml|xsl))",
@@ -5391,9 +5438,26 @@ const vercelConfig = {
           value: "text/xsl; charset=UTF-8"
         }
       ]
+    },
+    {
+      source: "/(.*\\.(?:css|js|svg|jpg|jpeg|png|webp|ico))",
+      headers: [
+        {
+          key: "Cache-Control",
+          value: "public, max-age=86400"
+        }
+      ]
     }
   ],
-  redirects: redirects
+  redirects: [
+    {
+      source: "/:path*",
+      has: [{ type: "host", value: "www.steelrebarcalculator.com" }],
+      destination: "https://steelrebarcalculator.com/:path*",
+      permanent: true
+    },
+    ...redirects
+  ]
 };
 fs.writeFileSync(path.join(OUT, "vercel.json"), JSON.stringify(vercelConfig, null, 2) + "\n");
 
@@ -5440,9 +5504,6 @@ function renderSitemapUrl(type, item, lang, lastmod, changefreq, priority) {
 
   // x-default pointing to English URL
   lines.push("    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"" + enUrl + "\"/>");
-  lines.push("    <lastmod>" + lastmod + "</lastmod>");
-  lines.push("    <changefreq>" + changefreq + "</changefreq>");
-  lines.push("    <priority>" + priority + "</priority>");
   lines.push("  </url>");
   return lines.join("\n");
 }
@@ -5466,7 +5527,7 @@ function buildLanguageSitemapSection(code) {
     if (isEn || code === "es" || code === "de") chunks.push(renderSitemapUrl("silo", silo, code, today, "monthly", "0.8"));
 
     // Calculators belonging to this specific Category
-    const childPages = PAGES.filter(p => p.cat === silo.cat);
+    const childPages = PAGES.filter(p => p.cat === silo.cat && (code === "en" || p.id !== "house"));
     childPages.forEach(p => {
       chunks.push(renderSitemapUrl("page", p, code, today, "yearly", pagePriority));
     });
@@ -5479,9 +5540,6 @@ function buildLanguageSitemapSection(code) {
     chunks.push([
       "  <url>",
       "    <loc>" + urlFor(code, p.slug) + "</loc>",
-      "    <lastmod>" + today + "</lastmod>",
-      "    <changefreq>yearly</changefreq>",
-      "    <priority>" + pagePriority + "</priority>",
       "  </url>"
     ].join("\n"));
   });
@@ -5532,7 +5590,6 @@ fs.writeFileSync(path.join(OUT, "sitemap-all.xml"), masterSitemapXml);
 fs.writeFileSync(path.join(OUT, "robots.txt"),
   'User-agent: *\nAllow: /\n' +
   'Sitemap: ' + SITE + '/sitemap.xml\n' +
-  'Sitemap: ' + SITE + '/sitemap_index.xml\n' +
   'Sitemap: ' + SITE + '/sitemap-en.xml\n');
 
 const totalSitemapUrls = (1 + PAGES.length) * SITEMAP_LANGS.length;
