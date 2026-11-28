@@ -728,3 +728,9 @@ body.nd-home .calc-shell { animation-delay: .1s; }
 @media (prefers-reduced-motion: reduce) {
   body.nd-home .hero h1, body.nd-home .calc-shell { animation: none !important; }
 }
+
+/* audit fixes 2026-11-28: author byline under H1 + standards references block */
+.byline{margin:.4rem 0 0}
+.byline a{color:inherit;text-decoration:underline}
+.refs ul{margin:.5rem 0 0;padding-left:1.25rem}
+.refs li{margin:.3rem 0}
