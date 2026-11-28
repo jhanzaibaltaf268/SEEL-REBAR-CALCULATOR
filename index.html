@@ -18,7 +18,6 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#0f172a" />
-<meta name="keywords" content="steel rebar calculator, rebar calculator, rebar weight calculator, concrete slab rebar calculator, rebar spacing calculator, rebar cost calculator" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://steelrebarcalculator.com/" />
 <link rel="alternate" hreflang="en" href="https://steelrebarcalculator.com/" />
@@ -48,6 +47,10 @@
 <meta property="og:description" content="Steel rebar calculator for slabs, footings and walls — bar count, weight, stock bars and cost, plus 21 free rebar tools for spacing, laps and tonnage." />
 <meta property="og:url" content="https://steelrebarcalculator.com/" />
 <meta property="og:type" content="website" />
+<meta property="og:image" content="https://steelrebarcalculator.com/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:image" content="https://steelrebarcalculator.com/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Steel Rebar Calculator" />
 <meta name="twitter:description" content="Steel rebar calculator for slabs, footings and walls — bar count, weight, stock bars and cost, plus 21 free rebar tools for spacing, laps and tonnage." />
@@ -59,7 +62,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"Steel Rebar Calculator","applicationCategory":"BusinessApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free steel rebar calculator for slabs, footings and walls. Get bar count, linear feet, weight, stock-bar count and cost."}
+{"@context":"https://schema.org","@type":"WebApplication","name":"Steel Rebar Calculator","applicationCategory":"BusinessApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free steel rebar calculator for slabs, footings and walls. Get bar count, linear feet, weight, stock-bar count and cost.","author":{"@type":"Person","name":"Jhanzaib"},"dateModified":"2026-11-28"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Steel Rebar Calculator","url":"https://steelrebarcalculator.com/","logo":"https://steelrebarcalculator.com/favicon.svg"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Steel Rebar Calculator","url":"https://steelrebarcalculator.com/"}
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many rebars do I need for a slab?", "acceptedAnswer": {"@type": "Answer", "text": "Use the calculator above: enter length, width, spacing and bar size. As a check, a 20 × 15 ft slab at 12 in spacing with #4 bars needs 37 bars, 635 linear feet and 424.2 lb of steel."}}, {"@type": "Question", "name": "What spacing should I use for a driveway?", "acceptedAnswer": {"@type": "Answer", "text": "A 12 in grid is the typical default for residential driveways; lighter patios can go to 18 in. Follow the engineer's drawings where they exist."}}, {"@type": "Question", "name": "What size rebar for a house slab?", "acceptedAnswer": {"@type": "Answer", "text": "#4 is the most common choice for house slabs and footings; #3 suits light patios. The engineer decides where loads are heavier."}}, {"@type": "Question", "name": "How do I convert kg to tons?", "acceptedAnswer": {"@type": "Answer", "text": "Divide kg by 1,000 for metric tonnes and by 907.2 for US short tons. The worked slab: 192.4 kg = 0.19 tonnes = 0.21 short tons."}}, {"@type": "Question", "name": "How long is a stock bar?", "acceptedAnswer": {"@type": "Answer", "text": "20 ft and 40 ft in the US, 6 m and 12 m metric. The calculator counts how many sticks your total linear feet needs."}}, {"@type": "Question", "name": "Do I need two layers of rebar?", "acceptedAnswer": {"@type": "Answer", "text": "Thin slabs on grade usually need one layer; thicker or loaded slabs need two. If the drawings show top and bottom steel, set Layers to 2."}}, {"@type": "Question", "name": "How much does rebar cost?", "acceptedAnswer": {"@type": "Answer", "text": "It varies by supplier and region. The calculator's cost is weight times the price you enter — get a per-lb or per-kg quote and enter it to price your job."}}, {"@type": "Question", "name": "Can I bend rebar by hand?", "acceptedAnswer": {"@type": "Answer", "text": "Bars up to #5 can be bent on site with a manual bender or a bending table. Larger bars belong in the shop: hand-bending #6 and up gives sloppy angles and risks cracking the bar. Never bend with heat, and never straighten and re-bend a bar."}}, {"@type": "Question", "name": "How do I stop rebar rusting before the pour?", "acceptedAnswer": {"@type": "Answer", "text": "Stack bars on timber off the ground, under cover, and keep them dry. Light surface rust is harmless and even improves bond; heavy scaling that flakes off in layers is not, and those bars should be brushed or rejected."}}, {"@type": "Question", "name": "What is the difference between #4 and 12 mm bar?", "acceptedAnswer": {"@type": "Answer", "text": "A #4 bar is 12.7 mm across and weighs 0.668 lb/ft (0.994 kg/m). A 12 mm metric bar weighs 0.887 kg/m. They are close but not identical, so do not mix them in one cage or one calculation."}}, {"@type": "Question", "name": "Is this steel rebar calculator for steel only, or fiberglass too?", "acceptedAnswer": {"@type": "Answer", "text": "Steel only. Every weight in the tables and the calculator comes from steel's density (7,850 kg/m³, the d² ÷ 162.28 formula). Fiberglass (GFRP) rebar weighs roughly a quarter as much and is sized and spaced differently — do not use these numbers for it."}}]}</script>
 <style>
@@ -324,6 +333,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;a
   <!-- HERO: H1 → Calculator (minimal hero, per site style) -->
   <header class="hero">
     <h1>Steel Rebar Calculator</h1>
+    <p style="color:#5c626b;font-size:.9rem;margin:.4rem 0 0">By <a href="/about.html">Jhanzaib</a> · Last updated <time datetime="2026-11-28">28 November 2026</time></p>
     <p class="lede">Enter your dimensions, pick a bar size, and get the exact bar count, linear feet, weight, stock bars to order and total cost — in seconds, free, with no sign-up.</p>
   </header>
 
