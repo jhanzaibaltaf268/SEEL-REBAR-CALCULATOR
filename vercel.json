@@ -1,5 +1,6 @@
 {
   "cleanUrls": true,
+  "trailingSlash": false,
   "headers": [
     {
       "source": "/(.*sitemap.*\\.(?:xml|xsl))",
@@ -26,9 +27,29 @@
           "value": "text/xsl; charset=UTF-8"
         }
       ]
+    },
+    {
+      "source": "/(.*\\.(?:css|js|svg|jpg|jpeg|png|webp|ico))",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
     }
   ],
   "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.steelrebarcalculator.com"
+        }
+      ],
+      "destination": "https://steelrebarcalculator.com/:path*",
+      "permanent": true
+    },
     {
       "source": "/dummy-preview",
       "destination": "/",
