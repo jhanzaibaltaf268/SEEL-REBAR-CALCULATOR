@@ -5451,6 +5451,12 @@ const vercelConfig = {
   ],
   redirects: [
     {
+      source: "/",
+      has: [{ type: "host", value: "www.steelrebarcalculator.com" }],
+      destination: "https://steelrebarcalculator.com/",
+      permanent: true
+    },
+    {
       source: "/:path*",
       has: [{ type: "host", value: "www.steelrebarcalculator.com" }],
       destination: "https://steelrebarcalculator.com/:path*",
