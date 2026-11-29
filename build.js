@@ -4655,7 +4655,7 @@ function renderToolShell(lang, activeCalcId){
       ${tabsHtml}
     </aside>
     <div class="calc-panel">
-      <h2 id="calc-title">${activePage ? pH1(activePage, lang) : ""}</h2>
+      <p id="calc-title" class="calc-title">${activePage ? pH1(activePage, lang) : ""}</p>
       <p id="calc-desc" class="calc-desc"></p>
       <div id="inputs" class="inputs"></div>
       <div class="result" aria-live="polite">
@@ -5413,6 +5413,35 @@ const vercelConfig = {
   cleanUrls: true,
   trailingSlash: false,
   headers: [
+    {
+      source: "/(.*)",
+      headers: [
+        {
+          key: "Strict-Transport-Security",
+          value: "max-age=63072000; includeSubDomains"
+        },
+        {
+          key: "X-Content-Type-Options",
+          value: "nosniff"
+        },
+        {
+          key: "X-Frame-Options",
+          value: "DENY"
+        },
+        {
+          key: "Referrer-Policy",
+          value: "strict-origin-when-cross-origin"
+        },
+        {
+          key: "Permissions-Policy",
+          value: "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+        },
+        {
+          key: "Content-Security-Policy",
+          value: "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+        }
+      ]
+    },
     {
       source: "/(.*sitemap.*\\.(?:xml|xsl))",
       headers: [

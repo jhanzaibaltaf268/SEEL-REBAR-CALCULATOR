@@ -1,0 +1,43 @@
+# Steel Rebar Calculator
+
+> Free steel rebar calculators for weight, cost, spacing, lap length, tonnage and detailing — 21 tools plus a house steel calculator, no sign-up needed. Available in English and 21 other languages.
+
+## Main pages
+
+- [Steel Rebar Calculator](https://steelrebarcalculator.com/): Free rebar calculators for weight, slab and footing takeoff, spacing, lap and development length, tonnage and cost.
+- [Rebar Weight Calculator](https://steelrebarcalculator.com/rebar-weight-calculator): Bar size, length and quantity to exact kg, lb and tons.
+- [Rebar Area Calculator (Ast)](https://steelrebarcalculator.com/rebar-area-calculator): Cross-sectional steel area for bars and bar groups.
+- [Rebar Quantity Calculator](https://steelrebarcalculator.com/rebar-quantity-calculator): How much rebar a job needs, by weight and bar count.
+- [Concrete Slab Rebar Calculator](https://steelrebarcalculator.com/concrete-slab-rebar-calculator): Slab reinforcement by area, spacing and bar size.
+- [Footing Rebar Calculator](https://steelrebarcalculator.com/footing-rebar-calculator): Footing reinforcement by size, spacing and bar size.
+- [Rebar Mat / Grid Calculator](https://steelrebarcalculator.com/rebar-mat-grid-calculator): Welded mesh and bar grid quantities.
+- [Concrete and Rebar Calculator](https://steelrebarcalculator.com/concrete-and-rebar-calculator): Concrete volume and rebar together for slabs, footings and walls.
+- [Driveway Rebar Calculator](https://steelrebarcalculator.com/driveway-rebar-calculator): Driveway slab reinforcement and concrete volume.
+- [Rebar Spacing Calculator](https://steelrebarcalculator.com/rebar-spacing-calculator): Bar spacing from area, width and bar size.
+- [Rebar Development Length Calculator](https://steelrebarcalculator.com/rebar-development-length-calculator): Development length for straight, hooked and headed bars.
+- [Rebar Lap Length Calculator](https://steelrebarcalculator.com/rebar-lap-length-calculator): Lap splice length by bar size, grade and concrete strength.
+- [Rebar Hook, Bend and Cutting Length Calculator](https://steelrebarcalculator.com/rebar-hook-bend-cutting-length-calculator): Hook, bend and cutting lengths for stirrups and bent bars.
+- [Stirrup / Tie Cutting Length Calculator](https://steelrebarcalculator.com/stirrup-tie-cutting-length-calculator): Cutting length for stirrups and ties.
+- [Rebar Chair Calculator](https://steelrebarcalculator.com/rebar-chair-calculator): Chair spacing and count to support rebar at the right cover.
+- [Rebar Tie Wire Calculator](https://steelrebarcalculator.com/rebar-tie-wire-calculator): Tie wire quantity for tying rebar intersections.
+- [Column Rebar Calculator](https://steelrebarcalculator.com/column-rebar-calculator): Column reinforcement by size, bars and ties.
+- [Beam Rebar Calculator](https://steelrebarcalculator.com/beam-rebar-calculator): Beam reinforcement by size, span and loads.
+- [Wall Rebar Calculator](https://steelrebarcalculator.com/wall-rebar-calculator): Wall reinforcement by length, height and spacing.
+- [Pool Rebar Calculator](https://steelrebarcalculator.com/pool-rebar-calculator): Swimming pool shell reinforcement.
+- [Rebar Cost Calculator](https://steelrebarcalculator.com/rebar-cost-calculator): Rebar cost from weight and price per kg or per ton.
+- [Rebar Tonnage Calculator](https://steelrebarcalculator.com/rebar-tonnage-calculator): Total rebar tonnage for a project from bar lists.
+- [House Steel Calculator](https://steelrebarcalculator.com/house-steel-calculator): Total steel for a house by floor area and construction type.
+
+## Calculator groups
+
+- [Concrete and Rebar Estimating Calculators](https://steelrebarcalculator.com/concrete-rebar-estimating-calculators): Slab, footing, concrete and driveway tools.
+- [Rebar Weight Calculators](https://steelrebarcalculator.com/rebar-weight-calculators): Weight, area, quantity and tonnage tools.
+- [Rebar Cost and Tonnage Calculators](https://steelrebarcalculator.com/rebar-cost-tonnage-calculators): Cost and tonnage tools.
+- [Rebar Detailing Calculators](https://steelrebarcalculator.com/rebar-detailing-calculators): Lap, development length, hooks, stirrups, chairs and tie wire.
+- [Structural Rebar Calculators](https://steelrebarcalculator.com/structural-rebar-calculators): Column, beam, wall and pool tools.
+
+## About
+
+- [About](https://steelrebarcalculator.com/about): What Steel Rebar Calculator is and who runs it.
+- [Contact](https://steelrebarcalculator.com/contact): Corrections, suggestions or questions about the calculators.
+- [Privacy Policy](https://steelrebarcalculator.com/privacy): What data the site and its analytics and advertising partners collect.
