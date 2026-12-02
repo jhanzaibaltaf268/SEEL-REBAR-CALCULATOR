@@ -5378,7 +5378,10 @@ LANGS.forEach(l => {
     const slug = pageSlug(p, lang);
     fs.writeFileSync(path.join(outDir, slug + ".html"), renderPage(p, lang));
     pageCount++;
-    if (lang !== "en") {
+    // Skip the EN-slug → locale-slug redirect when the locale slug is the
+    // same as the EN slug (e.g. house-steel-calculator is untranslated):
+    // otherwise source == destination and Vercel loops forever on that URL.
+    if (lang !== "en" && slug !== p.slug) {
       redirects.push({
         source: `/${l.dir}/${p.slug}`,
         destination: `/${l.dir}/${slug}`,
