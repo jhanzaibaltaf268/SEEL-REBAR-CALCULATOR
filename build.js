@@ -4110,17 +4110,40 @@ const { LANGS, CALC, UI, TPL, G } = I;
    generated, NOT in the sitemap, and NOT linked anywhere: no hreflang, no
    header language link, no tabs/footer/related/workflow card, no slug-map entry.
    Source of truth: locale-audit-2026-12-02/phase3-redirect-remove-list-2026-12-02.xlsx,
-   sheet "Decisions (49)", the 40 REDIRECT 301 rows. Sheet 2/3 are NOT applied. */
+   sheet "Decisions (49)", the 40 REDIRECT 301 rows. Sheet 2/3 are NOT applied.
+   Phase 3b (2026-12-02): 5 whole locales removed on impressions evidence —
+   GSC last 6 months under 20 impressions (et 8, lv 9, hu 10, ro 13, lt 14;
+   Bing 0/3/0/3/4). Every tool page in et/lv/hu/ro/lt is in this map, and the
+   locale home page redirects to the EN home (see the LANGS loop below).
+   Source: locale-audit-2026-12-02/impressions-check-2026-12-02.md. */
 const PHASE3_REDIRECTED = {
   cost:    new Set(["sv", "fi", "da", "et", "nl", "hr", "lt", "sk", "cs", "lv", "pl", "el", "hu", "ro", "sl"]),
   tonnage: new Set(["sv", "fi", "da", "et", "nl", "hr", "lt", "sk", "cs", "lv", "pl", "el", "hu", "ro", "sl"]),
-  weight:  new Set(["sv", "fi", "da"]),
-  beam:    new Set(["sv", "fi"]),
-  pool:    new Set(["sv", "fi"]),
-  wall:    new Set(["sv", "fi"]),
-  area:    new Set(["sv"]),
+  weight:  new Set(["sv", "fi", "da", "et", "lv", "hu", "ro", "lt"]),
+  beam:    new Set(["sv", "fi", "et", "lv", "hu", "ro", "lt"]),
+  pool:    new Set(["sv", "fi", "et", "lv", "hu", "ro", "lt"]),
+  wall:    new Set(["sv", "fi", "et", "lv", "hu", "ro", "lt"]),
+  area:    new Set(["sv", "et", "lv", "hu", "ro", "lt"]),
+  quantity:  new Set(["et", "lv", "hu", "ro", "lt"]),
+  slab:      new Set(["et", "lv", "hu", "ro", "lt"]),
+  footing:   new Set(["et", "lv", "hu", "ro", "lt"]),
+  mat:       new Set(["et", "lv", "hu", "ro", "lt"]),
+  concrete:  new Set(["et", "lv", "hu", "ro", "lt"]),
+  driveway:  new Set(["et", "lv", "hu", "ro", "lt"]),
+  spacing:   new Set(["et", "lv", "hu", "ro", "lt"]),
+  develop:   new Set(["et", "lv", "hu", "ro", "lt"]),
+  lap:       new Set(["et", "lv", "hu", "ro", "lt"]),
+  hook:      new Set(["et", "lv", "hu", "ro", "lt"]),
+  stirrup:   new Set(["et", "lv", "hu", "ro", "lt"]),
+  chair:     new Set(["et", "lv", "hu", "ro", "lt"]),
+  tiewire:   new Set(["et", "lv", "hu", "ro", "lt"]),
+  column:    new Set(["et", "lv", "hu", "ro", "lt"]),
 };
 const isRedirected = (p, lang) => !!(p && PHASE3_REDIRECTED[p.id] && PHASE3_REDIRECTED[p.id].has(lang));
+/* Phase 3b: whole locales removed — no page of any kind is generated for them,
+   and they leave the language switcher, hreflang, slug map and sitemaps. */
+const PHASE3_REMOVED_LANGS = new Set(["et", "lv", "hu", "ro", "lt"]);
+const isRemovedLang = lang => PHASE3_REMOVED_LANGS.has(lang);
 const trG = (s, lang) => (lang==="en" || !G[s] || !G[s][lang]) ? s : G[s][lang];
 
 const HUB_H1 = { en:"Steel Rebar Calculator", es:"Calculadora de Acero Corrugado",
@@ -4560,7 +4583,8 @@ function altLinks(type, item){
   // Silo hubs exist in English only, so they carry no localized alternates
   const list = type === 'silo' ? LANGS.filter(l => l.code === 'en') : LANGS;
   // Phase 3: never emit a hreflang alternate to a redirected locale page.
-  const visible = list.filter(l => !(type === 'page' && isRedirected(item, l.code)));
+  // Phase 3b: removed locales get no alternate on any page type.
+  const visible = list.filter(l => !isRemovedLang(l.code) && !(type === 'page' && isRedirected(item, l.code)));
   return visible.map(l => {
     let slug;
     if (type === 'index') slug = 'index';
@@ -4592,7 +4616,7 @@ function langSwitch(curLang, type, item){
   const cur = LANGS.find(l=>l.code===curLang);
   return `<details class="lang-dropdown">
       <summary>🌐 ${cur.label} <span class="caret">▾</span></summary>
-      <div class="lang-menu">${LANGS.filter(l => !(type === 'page' && isRedirected(item, l.code))).map(l=>`<a class="lang${l.code===curLang?' active':''}" hreflang="${l.code}" href="${switchHref(curLang, l.code, type, item)}">${l.name}</a>`).join("")}</div>
+      <div class="lang-menu">${LANGS.filter(l => !isRemovedLang(l.code) && !(type === 'page' && isRedirected(item, l.code))).map(l=>`<a class="lang${l.code===curLang?' active':''}" hreflang="${l.code}" href="${switchHref(curLang, l.code, type, item)}">${l.name}</a>`).join("")}</div>
     </details>`;
 }
 
@@ -5301,6 +5325,8 @@ ${scripts(lang, null)}
 /* ---------- write everything ---------- */
 const slugMapByLang = {};
 LANGS.forEach(l => {
+  // Phase 3b: removed locales have no live URLs — no slug-map entry at all.
+  if (isRemovedLang(l.code)) return;
   slugMapByLang[l.code] = {};
   PAGES.forEach(p => {
     // House steel exists in English only; keep it out of locale maps so the
@@ -5351,7 +5377,8 @@ LANGS.forEach(l => {
     const existing = fs.readdirSync(outDir);
     existing.forEach(f => {
       const standalone = STANDALONE_PAGES.some(p => p.lang === lang && p.slug + ".html" === f);
-      if (f.endsWith(".html") && f !== "index.html" && !standalone) {
+      // Phase 3b: a removed locale keeps no index.html either.
+      if (f.endsWith(".html") && (f !== "index.html" || isRemovedLang(lang)) && !standalone) {
         fs.unlinkSync(path.join(outDir, f));
       }
     });
@@ -5359,7 +5386,14 @@ LANGS.forEach(l => {
 
   // Flagship English index.html is maintained as the Phase 1 rank-winning homepage.
   if (lang !== "en") {
-    fs.writeFileSync(path.join(outDir,"index.html"), renderHub(lang));
+    if (isRemovedLang(lang)) {
+      // Phase 3b: whole locale removed — its home URL 301s to the EN home.
+      redirects.push({ source: `/${l.dir}`, destination: "/", permanent: true });
+      redirects.push({ source: `/${l.dir}/`, destination: "/", permanent: true });
+      redirects.push({ source: `/${l.dir}/index.html`, destination: "/", permanent: true });
+    } else {
+      fs.writeFileSync(path.join(outDir,"index.html"), renderHub(lang));
+    }
   }
 
   // 301 Redirect each silo/category to its primary calculator
@@ -5588,8 +5622,9 @@ function renderSitemapUrl(type, item, lang, lastmod, changefreq, priority) {
   // Alternate links for every language in SITEMAP_LANGS
   // Silo hubs exist in English only, so they carry no localized alternates
   // Phase 3: never list a redirected locale page as an alternate.
+  // Phase 3b: removed locales get no alternate on any URL.
   const altLangs = (type === "silo" ? SITEMAP_LANGS.filter(l => l === lang) : SITEMAP_LANGS)
-    .filter(l => !(type === "page" && isRedirected(item, l)));
+    .filter(l => !isRemovedLang(l) && !(type === "page" && isRedirected(item, l)));
   altLangs.forEach(l => {
     let href;
     if (type === "index") href = urlFor(l, "index");
@@ -5645,8 +5680,10 @@ function buildLanguageSitemapSection(code) {
 }
 
 // 1. Generate dedicated per-language sitemaps (sitemap-en.xml, sitemap-es.xml, etc.)
+// Phase 3b: removed locales get no sitemap file at all.
 const languageXmlSections = {};
-SITEMAP_LANGS.forEach(code => {
+const ACTIVE_SITEMAP_LANGS = SITEMAP_LANGS.filter(code => !isRemovedLang(code));
+ACTIVE_SITEMAP_LANGS.forEach(code => {
   const section = buildLanguageSitemapSection(code);
   languageXmlSections[code] = section;
 
@@ -5663,7 +5700,7 @@ SITEMAP_LANGS.forEach(code => {
 const sitemapIndexXml =
   '<?xml version="1.0" encoding="UTF-8"?>\n' +
   '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-  SITEMAP_LANGS.map(code => {
+  ACTIVE_SITEMAP_LANGS.map(code => {
     return '  <sitemap>\n' +
       '    <loc>' + SITE + '/sitemap-' + code + '.xml</loc>\n' +
       '    <lastmod>' + today + '</lastmod>\n' +
@@ -5675,7 +5712,7 @@ fs.writeFileSync(path.join(OUT, "sitemap_index.xml"), sitemapIndexXml);
 fs.writeFileSync(path.join(OUT, "sitemap.xml"), sitemapIndexXml);
 
 // 3. Generate Unified Combined Sitemap (sitemap-all.xml)
-const allSections = SITEMAP_LANGS.map(code => languageXmlSections[code]).join('\n');
+const allSections = ACTIVE_SITEMAP_LANGS.map(code => languageXmlSections[code]).join('\n');
 const masterSitemapXml =
   '<?xml version="1.0" encoding="UTF-8"?>\n' +
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' +
@@ -5690,9 +5727,12 @@ fs.writeFileSync(path.join(OUT, "robots.txt"),
   'Sitemap: ' + SITE + '/sitemap-en.xml\n');
 
 const phase3Count = Object.values(PHASE3_REDIRECTED).reduce((n, s) => n + s.size, 0);
-const totalSitemapUrls = (1 + PAGES.length) * SITEMAP_LANGS.length - phase3Count;
+// Redirected pages in still-active sitemap languages only (removed locales
+// have no sitemap at all, so their 105 redirected pages are not subtracted).
+const phase3ActiveCount = Object.values(PHASE3_REDIRECTED).reduce((n, s) => n + [...s].filter(l => !isRemovedLang(l)).length, 0);
+const totalSitemapUrls = (1 + PAGES.length) * ACTIVE_SITEMAP_LANGS.length - phase3ActiveCount;
 const enUrls = 1 + PAGES.length;
-console.log('Generated ' + LANGS.length + ' languages × (' + PAGES.length + ' pages + hub) = ' + (pageCount + LANGS.length) + ' HTML files');
-console.log('Sitemap Index: Generated sitemap.xml and sitemap_index.xml indexing ' + SITEMAP_LANGS.length + ' language sitemaps');
-console.log('Sitemaps: ' + totalSitemapUrls + ' total URLs organized by category across ' + SITEMAP_LANGS.length + ' languages (' + enUrls + ' URLs in sitemap-en.xml)');
+console.log('Generated ' + LANGS.length + ' languages × (' + PAGES.length + ' pages + hub) = ' + (pageCount + LANGS.length - PHASE3_REMOVED_LANGS.size) + ' HTML files');
+console.log('Sitemap Index: Generated sitemap.xml and sitemap_index.xml indexing ' + ACTIVE_SITEMAP_LANGS.length + ' language sitemaps');
+console.log('Sitemaps: ' + totalSitemapUrls + ' total URLs organized by category across ' + ACTIVE_SITEMAP_LANGS.length + ' languages (' + enUrls + ' URLs in sitemap-en.xml)');
 console.log('Vercel: Generated ' + redirects.length + ' 301 redirects in vercel.json for legacy URLs and silos');

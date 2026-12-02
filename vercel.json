@@ -2141,83 +2141,98 @@
       "permanent": true
     },
     {
+      "source": "/ro",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ro/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ro/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/ro/greutate-calculatoare",
-      "destination": "/ro/calculator-greutate-armatura",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/ro/greutate-calculatoare.html",
-      "destination": "/ro/calculator-greutate-armatura",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-weight-calculators",
-      "destination": "/ro/calculator-greutate-armatura",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-weight-calculators.html",
-      "destination": "/ro/calculator-greutate-armatura",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/ro/antemasuratori-calculatoare",
-      "destination": "/ro/calculator-armatura-placa",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/antemasuratori-calculatoare.html",
-      "destination": "/ro/calculator-armatura-placa",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/concrete-rebar-estimating-calculators",
-      "destination": "/ro/calculator-armatura-placa",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/concrete-rebar-estimating-calculators.html",
-      "destination": "/ro/calculator-armatura-placa",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/detaliere-calculatoare",
-      "destination": "/ro/calculator-distanta-bare",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/ro/detaliere-calculatoare.html",
-      "destination": "/ro/calculator-distanta-bare",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-detailing-calculators",
-      "destination": "/ro/calculator-distanta-bare",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-detailing-calculators.html",
-      "destination": "/ro/calculator-distanta-bare",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/ro/elemente-calculatoare",
-      "destination": "/ro/calculator-armatura-stalp",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/elemente-calculatoare.html",
-      "destination": "/ro/calculator-armatura-stalp",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/structural-rebar-calculators",
-      "destination": "/ro/calculator-armatura-stalp",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/structural-rebar-calculators.html",
-      "destination": "/ro/calculator-armatura-stalp",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
@@ -2241,193 +2256,383 @@
       "permanent": true
     },
     {
+      "source": "/ro/calculator-greutate-armatura",
+      "destination": "/rebar-weight-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-greutate-armatura.html",
+      "destination": "/rebar-weight-calculator",
+      "permanent": true
+    },
+    {
       "source": "/ro/rebar-weight-calculator",
-      "destination": "/ro/calculator-greutate-armatura",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-weight-calculator.html",
-      "destination": "/ro/calculator-greutate-armatura",
+      "destination": "/rebar-weight-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-arie-otel-ast",
+      "destination": "/rebar-area-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-arie-otel-ast.html",
+      "destination": "/rebar-area-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-area-calculator",
-      "destination": "/ro/calculator-arie-otel-ast",
+      "destination": "/rebar-area-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-area-calculator.html",
-      "destination": "/ro/calculator-arie-otel-ast",
+      "destination": "/rebar-area-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-cantitate-armatura",
+      "destination": "/rebar-quantity-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-cantitate-armatura.html",
+      "destination": "/rebar-quantity-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-quantity-calculator",
-      "destination": "/ro/calculator-cantitate-armatura",
+      "destination": "/rebar-quantity-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-quantity-calculator.html",
-      "destination": "/ro/calculator-cantitate-armatura",
+      "destination": "/rebar-quantity-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-armatura-placa",
+      "destination": "/concrete-slab-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-armatura-placa.html",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/concrete-slab-rebar-calculator",
-      "destination": "/ro/calculator-armatura-placa",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/concrete-slab-rebar-calculator.html",
-      "destination": "/ro/calculator-armatura-placa",
+      "destination": "/concrete-slab-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-armatura-fundatie",
+      "destination": "/footing-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-armatura-fundatie.html",
+      "destination": "/footing-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/footing-rebar-calculator",
-      "destination": "/ro/calculator-armatura-fundatie",
+      "destination": "/footing-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/footing-rebar-calculator.html",
-      "destination": "/ro/calculator-armatura-fundatie",
+      "destination": "/footing-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-plasa-de-armatura",
+      "destination": "/rebar-mat-grid-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-plasa-de-armatura.html",
+      "destination": "/rebar-mat-grid-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-mat-grid-calculator",
-      "destination": "/ro/calculator-plasa-de-armatura",
+      "destination": "/rebar-mat-grid-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-mat-grid-calculator.html",
-      "destination": "/ro/calculator-plasa-de-armatura",
+      "destination": "/rebar-mat-grid-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/estimator-beton-si-armatura",
+      "destination": "/concrete-and-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/estimator-beton-si-armatura.html",
+      "destination": "/concrete-and-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/concrete-and-rebar-calculator",
-      "destination": "/ro/estimator-beton-si-armatura",
+      "destination": "/concrete-and-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/concrete-and-rebar-calculator.html",
-      "destination": "/ro/estimator-beton-si-armatura",
+      "destination": "/concrete-and-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-armatura-alee",
+      "destination": "/driveway-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-armatura-alee.html",
+      "destination": "/driveway-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/driveway-rebar-calculator",
-      "destination": "/ro/calculator-armatura-alee",
+      "destination": "/driveway-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/driveway-rebar-calculator.html",
-      "destination": "/ro/calculator-armatura-alee",
+      "destination": "/driveway-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-distanta-bare",
+      "destination": "/rebar-spacing-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-distanta-bare.html",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-spacing-calculator",
-      "destination": "/ro/calculator-distanta-bare",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-spacing-calculator.html",
-      "destination": "/ro/calculator-distanta-bare",
+      "destination": "/rebar-spacing-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-lungime-de-ancorare",
+      "destination": "/rebar-development-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-lungime-de-ancorare.html",
+      "destination": "/rebar-development-length-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-development-length-calculator",
-      "destination": "/ro/calculator-lungime-de-ancorare",
+      "destination": "/rebar-development-length-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-development-length-calculator.html",
-      "destination": "/ro/calculator-lungime-de-ancorare",
+      "destination": "/rebar-development-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-lungime-de-suprapunere",
+      "destination": "/rebar-lap-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-lungime-de-suprapunere.html",
+      "destination": "/rebar-lap-length-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-lap-length-calculator",
-      "destination": "/ro/calculator-lungime-de-suprapunere",
+      "destination": "/rebar-lap-length-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-lap-length-calculator.html",
-      "destination": "/ro/calculator-lungime-de-suprapunere",
+      "destination": "/rebar-lap-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-carlige-indoiri-si-taiere",
+      "destination": "/rebar-hook-bend-cutting-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-carlige-indoiri-si-taiere.html",
+      "destination": "/rebar-hook-bend-cutting-length-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-hook-bend-cutting-length-calculator",
-      "destination": "/ro/calculator-carlige-indoiri-si-taiere",
+      "destination": "/rebar-hook-bend-cutting-length-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-hook-bend-cutting-length-calculator.html",
-      "destination": "/ro/calculator-carlige-indoiri-si-taiere",
+      "destination": "/rebar-hook-bend-cutting-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-taiere-etrieri",
+      "destination": "/stirrup-tie-cutting-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-taiere-etrieri.html",
+      "destination": "/stirrup-tie-cutting-length-calculator",
       "permanent": true
     },
     {
       "source": "/ro/stirrup-tie-cutting-length-calculator",
-      "destination": "/ro/calculator-taiere-etrieri",
+      "destination": "/stirrup-tie-cutting-length-calculator",
       "permanent": true
     },
     {
       "source": "/ro/stirrup-tie-cutting-length-calculator.html",
-      "destination": "/ro/calculator-taiere-etrieri",
+      "destination": "/stirrup-tie-cutting-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-distantieri",
+      "destination": "/rebar-chair-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-distantieri.html",
+      "destination": "/rebar-chair-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-chair-calculator",
-      "destination": "/ro/calculator-distantieri",
+      "destination": "/rebar-chair-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-chair-calculator.html",
-      "destination": "/ro/calculator-distantieri",
+      "destination": "/rebar-chair-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-sarma-de-legat",
+      "destination": "/rebar-tie-wire-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-sarma-de-legat.html",
+      "destination": "/rebar-tie-wire-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-tie-wire-calculator",
-      "destination": "/ro/calculator-sarma-de-legat",
+      "destination": "/rebar-tie-wire-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-tie-wire-calculator.html",
-      "destination": "/ro/calculator-sarma-de-legat",
+      "destination": "/rebar-tie-wire-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-armatura-stalp",
+      "destination": "/column-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-armatura-stalp.html",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/column-rebar-calculator",
-      "destination": "/ro/calculator-armatura-stalp",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/column-rebar-calculator.html",
-      "destination": "/ro/calculator-armatura-stalp",
+      "destination": "/column-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-armatura-grinda",
+      "destination": "/beam-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-armatura-grinda.html",
+      "destination": "/beam-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/beam-rebar-calculator",
-      "destination": "/ro/calculator-armatura-grinda",
+      "destination": "/beam-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/beam-rebar-calculator.html",
-      "destination": "/ro/calculator-armatura-grinda",
+      "destination": "/beam-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-armatura-perete",
+      "destination": "/wall-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-armatura-perete.html",
+      "destination": "/wall-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/wall-rebar-calculator",
-      "destination": "/ro/calculator-armatura-perete",
+      "destination": "/wall-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/wall-rebar-calculator.html",
-      "destination": "/ro/calculator-armatura-perete",
+      "destination": "/wall-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-armatura-piscina",
+      "destination": "/pool-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-armatura-piscina.html",
+      "destination": "/pool-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/pool-rebar-calculator",
-      "destination": "/ro/calculator-armatura-piscina",
+      "destination": "/pool-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/ro/pool-rebar-calculator.html",
-      "destination": "/ro/calculator-armatura-piscina",
+      "destination": "/pool-rebar-calculator",
       "permanent": true
     },
     {
@@ -3851,83 +4056,98 @@
       "permanent": true
     },
     {
+      "source": "/hu",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/hu/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/hu/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/hu/toemeg-kalkulatorok",
-      "destination": "/hu/vasalas-toemeg-kalkulator",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/hu/toemeg-kalkulatorok.html",
-      "destination": "/hu/vasalas-toemeg-kalkulator",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-weight-calculators",
-      "destination": "/hu/vasalas-toemeg-kalkulator",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-weight-calculators.html",
-      "destination": "/hu/vasalas-toemeg-kalkulator",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/hu/mennyiseg-kalkulatorok",
-      "destination": "/hu/lemez-vasalas-kalkulator",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/mennyiseg-kalkulatorok.html",
-      "destination": "/hu/lemez-vasalas-kalkulator",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/concrete-rebar-estimating-calculators",
-      "destination": "/hu/lemez-vasalas-kalkulator",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/concrete-rebar-estimating-calculators.html",
-      "destination": "/hu/lemez-vasalas-kalkulator",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/vasalasi-rajz-kalkulatorok",
-      "destination": "/hu/vas-kiosztas-kalkulator",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/hu/vasalasi-rajz-kalkulatorok.html",
-      "destination": "/hu/vas-kiosztas-kalkulator",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-detailing-calculators",
-      "destination": "/hu/vas-kiosztas-kalkulator",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-detailing-calculators.html",
-      "destination": "/hu/vas-kiosztas-kalkulator",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/hu/szerkezeti-elemek-kalkulatorok",
-      "destination": "/hu/oszlop-vasalas-kalkulator",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/szerkezeti-elemek-kalkulatorok.html",
-      "destination": "/hu/oszlop-vasalas-kalkulator",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/structural-rebar-calculators",
-      "destination": "/hu/oszlop-vasalas-kalkulator",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/structural-rebar-calculators.html",
-      "destination": "/hu/oszlop-vasalas-kalkulator",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
@@ -3951,193 +4171,383 @@
       "permanent": true
     },
     {
+      "source": "/hu/vasalas-toemeg-kalkulator",
+      "destination": "/rebar-weight-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/vasalas-toemeg-kalkulator.html",
+      "destination": "/rebar-weight-calculator",
+      "permanent": true
+    },
+    {
       "source": "/hu/rebar-weight-calculator",
-      "destination": "/hu/vasalas-toemeg-kalkulator",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-weight-calculator.html",
-      "destination": "/hu/vasalas-toemeg-kalkulator",
+      "destination": "/rebar-weight-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/acelteruelet-kalkulator-ast",
+      "destination": "/rebar-area-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/acelteruelet-kalkulator-ast.html",
+      "destination": "/rebar-area-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-area-calculator",
-      "destination": "/hu/acelteruelet-kalkulator-ast",
+      "destination": "/rebar-area-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-area-calculator.html",
-      "destination": "/hu/acelteruelet-kalkulator-ast",
+      "destination": "/rebar-area-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/vasalas-mennyiseg-kalkulator",
+      "destination": "/rebar-quantity-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/vasalas-mennyiseg-kalkulator.html",
+      "destination": "/rebar-quantity-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-quantity-calculator",
-      "destination": "/hu/vasalas-mennyiseg-kalkulator",
+      "destination": "/rebar-quantity-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-quantity-calculator.html",
-      "destination": "/hu/vasalas-mennyiseg-kalkulator",
+      "destination": "/rebar-quantity-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/lemez-vasalas-kalkulator",
+      "destination": "/concrete-slab-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/lemez-vasalas-kalkulator.html",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/concrete-slab-rebar-calculator",
-      "destination": "/hu/lemez-vasalas-kalkulator",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/concrete-slab-rebar-calculator.html",
-      "destination": "/hu/lemez-vasalas-kalkulator",
+      "destination": "/concrete-slab-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/alaptest-vasalas-kalkulator",
+      "destination": "/footing-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/alaptest-vasalas-kalkulator.html",
+      "destination": "/footing-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/footing-rebar-calculator",
-      "destination": "/hu/alaptest-vasalas-kalkulator",
+      "destination": "/footing-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/footing-rebar-calculator.html",
-      "destination": "/hu/alaptest-vasalas-kalkulator",
+      "destination": "/footing-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/vashalo-kalkulator",
+      "destination": "/rebar-mat-grid-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/vashalo-kalkulator.html",
+      "destination": "/rebar-mat-grid-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-mat-grid-calculator",
-      "destination": "/hu/vashalo-kalkulator",
+      "destination": "/rebar-mat-grid-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-mat-grid-calculator.html",
-      "destination": "/hu/vashalo-kalkulator",
+      "destination": "/rebar-mat-grid-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/beton-es-vasalas-becslo",
+      "destination": "/concrete-and-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/beton-es-vasalas-becslo.html",
+      "destination": "/concrete-and-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/concrete-and-rebar-calculator",
-      "destination": "/hu/beton-es-vasalas-becslo",
+      "destination": "/concrete-and-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/concrete-and-rebar-calculator.html",
-      "destination": "/hu/beton-es-vasalas-becslo",
+      "destination": "/concrete-and-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/kocsibeallo-vasalas-kalkulator",
+      "destination": "/driveway-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/kocsibeallo-vasalas-kalkulator.html",
+      "destination": "/driveway-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/driveway-rebar-calculator",
-      "destination": "/hu/kocsibeallo-vasalas-kalkulator",
+      "destination": "/driveway-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/driveway-rebar-calculator.html",
-      "destination": "/hu/kocsibeallo-vasalas-kalkulator",
+      "destination": "/driveway-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/vas-kiosztas-kalkulator",
+      "destination": "/rebar-spacing-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/vas-kiosztas-kalkulator.html",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-spacing-calculator",
-      "destination": "/hu/vas-kiosztas-kalkulator",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-spacing-calculator.html",
-      "destination": "/hu/vas-kiosztas-kalkulator",
+      "destination": "/rebar-spacing-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/lehorgonyzasi-hossz-kalkulator",
+      "destination": "/rebar-development-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/lehorgonyzasi-hossz-kalkulator.html",
+      "destination": "/rebar-development-length-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-development-length-calculator",
-      "destination": "/hu/lehorgonyzasi-hossz-kalkulator",
+      "destination": "/rebar-development-length-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-development-length-calculator.html",
-      "destination": "/hu/lehorgonyzasi-hossz-kalkulator",
+      "destination": "/rebar-development-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/atfedesi-hossz-kalkulator",
+      "destination": "/rebar-lap-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/atfedesi-hossz-kalkulator.html",
+      "destination": "/rebar-lap-length-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-lap-length-calculator",
-      "destination": "/hu/atfedesi-hossz-kalkulator",
+      "destination": "/rebar-lap-length-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-lap-length-calculator.html",
-      "destination": "/hu/atfedesi-hossz-kalkulator",
+      "destination": "/rebar-lap-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/kampo-hajlitas-es-vagas-kalkulator",
+      "destination": "/rebar-hook-bend-cutting-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/kampo-hajlitas-es-vagas-kalkulator.html",
+      "destination": "/rebar-hook-bend-cutting-length-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-hook-bend-cutting-length-calculator",
-      "destination": "/hu/kampo-hajlitas-es-vagas-kalkulator",
+      "destination": "/rebar-hook-bend-cutting-length-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-hook-bend-cutting-length-calculator.html",
-      "destination": "/hu/kampo-hajlitas-es-vagas-kalkulator",
+      "destination": "/rebar-hook-bend-cutting-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/kengyel-vagas-kalkulator",
+      "destination": "/stirrup-tie-cutting-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/kengyel-vagas-kalkulator.html",
+      "destination": "/stirrup-tie-cutting-length-calculator",
       "permanent": true
     },
     {
       "source": "/hu/stirrup-tie-cutting-length-calculator",
-      "destination": "/hu/kengyel-vagas-kalkulator",
+      "destination": "/stirrup-tie-cutting-length-calculator",
       "permanent": true
     },
     {
       "source": "/hu/stirrup-tie-cutting-length-calculator.html",
-      "destination": "/hu/kengyel-vagas-kalkulator",
+      "destination": "/stirrup-tie-cutting-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/tavtarto-kalkulator",
+      "destination": "/rebar-chair-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/tavtarto-kalkulator.html",
+      "destination": "/rebar-chair-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-chair-calculator",
-      "destination": "/hu/tavtarto-kalkulator",
+      "destination": "/rebar-chair-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-chair-calculator.html",
-      "destination": "/hu/tavtarto-kalkulator",
+      "destination": "/rebar-chair-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/koetoezodrot-kalkulator",
+      "destination": "/rebar-tie-wire-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/koetoezodrot-kalkulator.html",
+      "destination": "/rebar-tie-wire-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-tie-wire-calculator",
-      "destination": "/hu/koetoezodrot-kalkulator",
+      "destination": "/rebar-tie-wire-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-tie-wire-calculator.html",
-      "destination": "/hu/koetoezodrot-kalkulator",
+      "destination": "/rebar-tie-wire-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/oszlop-vasalas-kalkulator",
+      "destination": "/column-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/oszlop-vasalas-kalkulator.html",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/column-rebar-calculator",
-      "destination": "/hu/oszlop-vasalas-kalkulator",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/column-rebar-calculator.html",
-      "destination": "/hu/oszlop-vasalas-kalkulator",
+      "destination": "/column-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/gerenda-vasalas-kalkulator",
+      "destination": "/beam-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/gerenda-vasalas-kalkulator.html",
+      "destination": "/beam-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/beam-rebar-calculator",
-      "destination": "/hu/gerenda-vasalas-kalkulator",
+      "destination": "/beam-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/beam-rebar-calculator.html",
-      "destination": "/hu/gerenda-vasalas-kalkulator",
+      "destination": "/beam-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/fal-vasalas-kalkulator",
+      "destination": "/wall-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/fal-vasalas-kalkulator.html",
+      "destination": "/wall-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/wall-rebar-calculator",
-      "destination": "/hu/fal-vasalas-kalkulator",
+      "destination": "/wall-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/wall-rebar-calculator.html",
-      "destination": "/hu/fal-vasalas-kalkulator",
+      "destination": "/wall-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/medence-vasalas-kalkulator",
+      "destination": "/pool-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/medence-vasalas-kalkulator.html",
+      "destination": "/pool-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/pool-rebar-calculator",
-      "destination": "/hu/medence-vasalas-kalkulator",
+      "destination": "/pool-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/hu/pool-rebar-calculator.html",
-      "destination": "/hu/medence-vasalas-kalkulator",
+      "destination": "/pool-rebar-calculator",
       "permanent": true
     },
     {
@@ -5851,83 +6261,98 @@
       "permanent": true
     },
     {
+      "source": "/et",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/et/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/et/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/et/kaal-kalkulaatorid",
-      "destination": "/et/sarruse-kaalu-kalkulaator",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/et/kaal-kalkulaatorid.html",
-      "destination": "/et/sarruse-kaalu-kalkulaator",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-weight-calculators",
-      "destination": "/et/sarruse-kaalu-kalkulaator",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-weight-calculators.html",
-      "destination": "/et/sarruse-kaalu-kalkulaator",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/et/mahud-kalkulaatorid",
-      "destination": "/et/plaadi-sarruse-kalkulaator",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/mahud-kalkulaatorid.html",
-      "destination": "/et/plaadi-sarruse-kalkulaator",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/concrete-rebar-estimating-calculators",
-      "destination": "/et/plaadi-sarruse-kalkulaator",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/concrete-rebar-estimating-calculators.html",
-      "destination": "/et/plaadi-sarruse-kalkulaator",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/detailimine-kalkulaatorid",
-      "destination": "/et/varraste-sammu-kalkulaator",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/et/detailimine-kalkulaatorid.html",
-      "destination": "/et/varraste-sammu-kalkulaator",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-detailing-calculators",
-      "destination": "/et/varraste-sammu-kalkulaator",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-detailing-calculators.html",
-      "destination": "/et/varraste-sammu-kalkulaator",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/et/elemendid-kalkulaatorid",
-      "destination": "/et/samba-sarruse-kalkulaator",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/elemendid-kalkulaatorid.html",
-      "destination": "/et/samba-sarruse-kalkulaator",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/structural-rebar-calculators",
-      "destination": "/et/samba-sarruse-kalkulaator",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/structural-rebar-calculators.html",
-      "destination": "/et/samba-sarruse-kalkulaator",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
@@ -5951,193 +6376,383 @@
       "permanent": true
     },
     {
+      "source": "/et/sarruse-kaalu-kalkulaator",
+      "destination": "/rebar-weight-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/sarruse-kaalu-kalkulaator.html",
+      "destination": "/rebar-weight-calculator",
+      "permanent": true
+    },
+    {
       "source": "/et/rebar-weight-calculator",
-      "destination": "/et/sarruse-kaalu-kalkulaator",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-weight-calculator.html",
-      "destination": "/et/sarruse-kaalu-kalkulaator",
+      "destination": "/rebar-weight-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/terase-pindala-kalkulaator-ast",
+      "destination": "/rebar-area-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/terase-pindala-kalkulaator-ast.html",
+      "destination": "/rebar-area-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-area-calculator",
-      "destination": "/et/terase-pindala-kalkulaator-ast",
+      "destination": "/rebar-area-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-area-calculator.html",
-      "destination": "/et/terase-pindala-kalkulaator-ast",
+      "destination": "/rebar-area-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/sarruse-koguse-kalkulaator",
+      "destination": "/rebar-quantity-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/sarruse-koguse-kalkulaator.html",
+      "destination": "/rebar-quantity-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-quantity-calculator",
-      "destination": "/et/sarruse-koguse-kalkulaator",
+      "destination": "/rebar-quantity-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-quantity-calculator.html",
-      "destination": "/et/sarruse-koguse-kalkulaator",
+      "destination": "/rebar-quantity-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/plaadi-sarruse-kalkulaator",
+      "destination": "/concrete-slab-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/plaadi-sarruse-kalkulaator.html",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/concrete-slab-rebar-calculator",
-      "destination": "/et/plaadi-sarruse-kalkulaator",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/concrete-slab-rebar-calculator.html",
-      "destination": "/et/plaadi-sarruse-kalkulaator",
+      "destination": "/concrete-slab-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/vundamendi-sarruse-kalkulaator",
+      "destination": "/footing-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/vundamendi-sarruse-kalkulaator.html",
+      "destination": "/footing-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/footing-rebar-calculator",
-      "destination": "/et/vundamendi-sarruse-kalkulaator",
+      "destination": "/footing-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/footing-rebar-calculator.html",
-      "destination": "/et/vundamendi-sarruse-kalkulaator",
+      "destination": "/footing-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/sarrusvorgu-kalkulaator",
+      "destination": "/rebar-mat-grid-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/sarrusvorgu-kalkulaator.html",
+      "destination": "/rebar-mat-grid-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-mat-grid-calculator",
-      "destination": "/et/sarrusvorgu-kalkulaator",
+      "destination": "/rebar-mat-grid-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-mat-grid-calculator.html",
-      "destination": "/et/sarrusvorgu-kalkulaator",
+      "destination": "/rebar-mat-grid-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/betooni-ja-sarruse-kalkulaator",
+      "destination": "/concrete-and-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/betooni-ja-sarruse-kalkulaator.html",
+      "destination": "/concrete-and-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/concrete-and-rebar-calculator",
-      "destination": "/et/betooni-ja-sarruse-kalkulaator",
+      "destination": "/concrete-and-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/concrete-and-rebar-calculator.html",
-      "destination": "/et/betooni-ja-sarruse-kalkulaator",
+      "destination": "/concrete-and-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/sissesoidu-sarruse-kalkulaator",
+      "destination": "/driveway-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/sissesoidu-sarruse-kalkulaator.html",
+      "destination": "/driveway-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/driveway-rebar-calculator",
-      "destination": "/et/sissesoidu-sarruse-kalkulaator",
+      "destination": "/driveway-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/driveway-rebar-calculator.html",
-      "destination": "/et/sissesoidu-sarruse-kalkulaator",
+      "destination": "/driveway-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/varraste-sammu-kalkulaator",
+      "destination": "/rebar-spacing-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/varraste-sammu-kalkulaator.html",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-spacing-calculator",
-      "destination": "/et/varraste-sammu-kalkulaator",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-spacing-calculator.html",
-      "destination": "/et/varraste-sammu-kalkulaator",
+      "destination": "/rebar-spacing-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/ankurduspikkuse-kalkulaator",
+      "destination": "/rebar-development-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/ankurduspikkuse-kalkulaator.html",
+      "destination": "/rebar-development-length-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-development-length-calculator",
-      "destination": "/et/ankurduspikkuse-kalkulaator",
+      "destination": "/rebar-development-length-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-development-length-calculator.html",
-      "destination": "/et/ankurduspikkuse-kalkulaator",
+      "destination": "/rebar-development-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/jaetkupikkuse-kalkulaator",
+      "destination": "/rebar-lap-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/jaetkupikkuse-kalkulaator.html",
+      "destination": "/rebar-lap-length-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-lap-length-calculator",
-      "destination": "/et/jaetkupikkuse-kalkulaator",
+      "destination": "/rebar-lap-length-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-lap-length-calculator.html",
-      "destination": "/et/jaetkupikkuse-kalkulaator",
+      "destination": "/rebar-lap-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/konksu-painde-ja-loike-kalkulaator",
+      "destination": "/rebar-hook-bend-cutting-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/konksu-painde-ja-loike-kalkulaator.html",
+      "destination": "/rebar-hook-bend-cutting-length-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-hook-bend-cutting-length-calculator",
-      "destination": "/et/konksu-painde-ja-loike-kalkulaator",
+      "destination": "/rebar-hook-bend-cutting-length-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-hook-bend-cutting-length-calculator.html",
-      "destination": "/et/konksu-painde-ja-loike-kalkulaator",
+      "destination": "/rebar-hook-bend-cutting-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/solede-loike-kalkulaator",
+      "destination": "/stirrup-tie-cutting-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/solede-loike-kalkulaator.html",
+      "destination": "/stirrup-tie-cutting-length-calculator",
       "permanent": true
     },
     {
       "source": "/et/stirrup-tie-cutting-length-calculator",
-      "destination": "/et/solede-loike-kalkulaator",
+      "destination": "/stirrup-tie-cutting-length-calculator",
       "permanent": true
     },
     {
       "source": "/et/stirrup-tie-cutting-length-calculator.html",
-      "destination": "/et/solede-loike-kalkulaator",
+      "destination": "/stirrup-tie-cutting-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/tugede-kalkulaator",
+      "destination": "/rebar-chair-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/tugede-kalkulaator.html",
+      "destination": "/rebar-chair-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-chair-calculator",
-      "destination": "/et/tugede-kalkulaator",
+      "destination": "/rebar-chair-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-chair-calculator.html",
-      "destination": "/et/tugede-kalkulaator",
+      "destination": "/rebar-chair-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/sidumistraadi-kalkulaator",
+      "destination": "/rebar-tie-wire-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/sidumistraadi-kalkulaator.html",
+      "destination": "/rebar-tie-wire-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-tie-wire-calculator",
-      "destination": "/et/sidumistraadi-kalkulaator",
+      "destination": "/rebar-tie-wire-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-tie-wire-calculator.html",
-      "destination": "/et/sidumistraadi-kalkulaator",
+      "destination": "/rebar-tie-wire-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/samba-sarruse-kalkulaator",
+      "destination": "/column-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/samba-sarruse-kalkulaator.html",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/column-rebar-calculator",
-      "destination": "/et/samba-sarruse-kalkulaator",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/column-rebar-calculator.html",
-      "destination": "/et/samba-sarruse-kalkulaator",
+      "destination": "/column-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/tala-sarruse-kalkulaator",
+      "destination": "/beam-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/tala-sarruse-kalkulaator.html",
+      "destination": "/beam-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/beam-rebar-calculator",
-      "destination": "/et/tala-sarruse-kalkulaator",
+      "destination": "/beam-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/beam-rebar-calculator.html",
-      "destination": "/et/tala-sarruse-kalkulaator",
+      "destination": "/beam-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/seina-sarruse-kalkulaator",
+      "destination": "/wall-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/seina-sarruse-kalkulaator.html",
+      "destination": "/wall-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/wall-rebar-calculator",
-      "destination": "/et/seina-sarruse-kalkulaator",
+      "destination": "/wall-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/wall-rebar-calculator.html",
-      "destination": "/et/seina-sarruse-kalkulaator",
+      "destination": "/wall-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/basseini-sarruse-kalkulaator",
+      "destination": "/pool-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/basseini-sarruse-kalkulaator.html",
+      "destination": "/pool-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/pool-rebar-calculator",
-      "destination": "/et/basseini-sarruse-kalkulaator",
+      "destination": "/pool-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/et/pool-rebar-calculator.html",
-      "destination": "/et/basseini-sarruse-kalkulaator",
+      "destination": "/pool-rebar-calculator",
       "permanent": true
     },
     {
@@ -6181,83 +6796,98 @@
       "permanent": true
     },
     {
+      "source": "/lv",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/lv/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/lv/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/lv/svars-kalkulatori",
-      "destination": "/lv/stiegrojuma-svara-kalkulators",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/lv/svars-kalkulatori.html",
-      "destination": "/lv/stiegrojuma-svara-kalkulators",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-weight-calculators",
-      "destination": "/lv/stiegrojuma-svara-kalkulators",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-weight-calculators.html",
-      "destination": "/lv/stiegrojuma-svara-kalkulators",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/lv/apjomi-kalkulatori",
-      "destination": "/lv/platnes-stiegrojuma-kalkulators",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/apjomi-kalkulatori.html",
-      "destination": "/lv/platnes-stiegrojuma-kalkulators",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/concrete-rebar-estimating-calculators",
-      "destination": "/lv/platnes-stiegrojuma-kalkulators",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/concrete-rebar-estimating-calculators.html",
-      "destination": "/lv/platnes-stiegrojuma-kalkulators",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/detalizacija-kalkulatori",
-      "destination": "/lv/stienu-atstatuma-kalkulators",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/lv/detalizacija-kalkulatori.html",
-      "destination": "/lv/stienu-atstatuma-kalkulators",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-detailing-calculators",
-      "destination": "/lv/stienu-atstatuma-kalkulators",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-detailing-calculators.html",
-      "destination": "/lv/stienu-atstatuma-kalkulators",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/lv/elementi-kalkulatori",
-      "destination": "/lv/kolonnas-stiegrojuma-kalkulators",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/elementi-kalkulatori.html",
-      "destination": "/lv/kolonnas-stiegrojuma-kalkulators",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/structural-rebar-calculators",
-      "destination": "/lv/kolonnas-stiegrojuma-kalkulators",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/structural-rebar-calculators.html",
-      "destination": "/lv/kolonnas-stiegrojuma-kalkulators",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
@@ -6281,193 +6911,383 @@
       "permanent": true
     },
     {
+      "source": "/lv/stiegrojuma-svara-kalkulators",
+      "destination": "/rebar-weight-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/stiegrojuma-svara-kalkulators.html",
+      "destination": "/rebar-weight-calculator",
+      "permanent": true
+    },
+    {
       "source": "/lv/rebar-weight-calculator",
-      "destination": "/lv/stiegrojuma-svara-kalkulators",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-weight-calculator.html",
-      "destination": "/lv/stiegrojuma-svara-kalkulators",
+      "destination": "/rebar-weight-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/terauda-laukuma-kalkulators-ast",
+      "destination": "/rebar-area-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/terauda-laukuma-kalkulators-ast.html",
+      "destination": "/rebar-area-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-area-calculator",
-      "destination": "/lv/terauda-laukuma-kalkulators-ast",
+      "destination": "/rebar-area-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-area-calculator.html",
-      "destination": "/lv/terauda-laukuma-kalkulators-ast",
+      "destination": "/rebar-area-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/stiegrojuma-daudzuma-kalkulators",
+      "destination": "/rebar-quantity-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/stiegrojuma-daudzuma-kalkulators.html",
+      "destination": "/rebar-quantity-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-quantity-calculator",
-      "destination": "/lv/stiegrojuma-daudzuma-kalkulators",
+      "destination": "/rebar-quantity-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-quantity-calculator.html",
-      "destination": "/lv/stiegrojuma-daudzuma-kalkulators",
+      "destination": "/rebar-quantity-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/platnes-stiegrojuma-kalkulators",
+      "destination": "/concrete-slab-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/platnes-stiegrojuma-kalkulators.html",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/concrete-slab-rebar-calculator",
-      "destination": "/lv/platnes-stiegrojuma-kalkulators",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/concrete-slab-rebar-calculator.html",
-      "destination": "/lv/platnes-stiegrojuma-kalkulators",
+      "destination": "/concrete-slab-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/pamata-stiegrojuma-kalkulators",
+      "destination": "/footing-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/pamata-stiegrojuma-kalkulators.html",
+      "destination": "/footing-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/footing-rebar-calculator",
-      "destination": "/lv/pamata-stiegrojuma-kalkulators",
+      "destination": "/footing-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/footing-rebar-calculator.html",
-      "destination": "/lv/pamata-stiegrojuma-kalkulators",
+      "destination": "/footing-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/stiegrojuma-tikla-kalkulators",
+      "destination": "/rebar-mat-grid-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/stiegrojuma-tikla-kalkulators.html",
+      "destination": "/rebar-mat-grid-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-mat-grid-calculator",
-      "destination": "/lv/stiegrojuma-tikla-kalkulators",
+      "destination": "/rebar-mat-grid-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-mat-grid-calculator.html",
-      "destination": "/lv/stiegrojuma-tikla-kalkulators",
+      "destination": "/rebar-mat-grid-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/betona-un-stiegrojuma-kalkulators",
+      "destination": "/concrete-and-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/betona-un-stiegrojuma-kalkulators.html",
+      "destination": "/concrete-and-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/concrete-and-rebar-calculator",
-      "destination": "/lv/betona-un-stiegrojuma-kalkulators",
+      "destination": "/concrete-and-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/concrete-and-rebar-calculator.html",
-      "destination": "/lv/betona-un-stiegrojuma-kalkulators",
+      "destination": "/concrete-and-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/piebraucama-cela-stiegrojuma-kalkulators",
+      "destination": "/driveway-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/piebraucama-cela-stiegrojuma-kalkulators.html",
+      "destination": "/driveway-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/driveway-rebar-calculator",
-      "destination": "/lv/piebraucama-cela-stiegrojuma-kalkulators",
+      "destination": "/driveway-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/driveway-rebar-calculator.html",
-      "destination": "/lv/piebraucama-cela-stiegrojuma-kalkulators",
+      "destination": "/driveway-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/stienu-atstatuma-kalkulators",
+      "destination": "/rebar-spacing-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/stienu-atstatuma-kalkulators.html",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-spacing-calculator",
-      "destination": "/lv/stienu-atstatuma-kalkulators",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-spacing-calculator.html",
-      "destination": "/lv/stienu-atstatuma-kalkulators",
+      "destination": "/rebar-spacing-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/enkurojuma-garuma-kalkulators",
+      "destination": "/rebar-development-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/enkurojuma-garuma-kalkulators.html",
+      "destination": "/rebar-development-length-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-development-length-calculator",
-      "destination": "/lv/enkurojuma-garuma-kalkulators",
+      "destination": "/rebar-development-length-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-development-length-calculator.html",
-      "destination": "/lv/enkurojuma-garuma-kalkulators",
+      "destination": "/rebar-development-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/parlaiduma-garuma-kalkulators",
+      "destination": "/rebar-lap-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/parlaiduma-garuma-kalkulators.html",
+      "destination": "/rebar-lap-length-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-lap-length-calculator",
-      "destination": "/lv/parlaiduma-garuma-kalkulators",
+      "destination": "/rebar-lap-length-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-lap-length-calculator.html",
-      "destination": "/lv/parlaiduma-garuma-kalkulators",
+      "destination": "/rebar-lap-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/aku-liekumu-un-griesanas-kalkulators",
+      "destination": "/rebar-hook-bend-cutting-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/aku-liekumu-un-griesanas-kalkulators.html",
+      "destination": "/rebar-hook-bend-cutting-length-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-hook-bend-cutting-length-calculator",
-      "destination": "/lv/aku-liekumu-un-griesanas-kalkulators",
+      "destination": "/rebar-hook-bend-cutting-length-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-hook-bend-cutting-length-calculator.html",
-      "destination": "/lv/aku-liekumu-un-griesanas-kalkulators",
+      "destination": "/rebar-hook-bend-cutting-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/apskavu-griesanas-kalkulators",
+      "destination": "/stirrup-tie-cutting-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/apskavu-griesanas-kalkulators.html",
+      "destination": "/stirrup-tie-cutting-length-calculator",
       "permanent": true
     },
     {
       "source": "/lv/stirrup-tie-cutting-length-calculator",
-      "destination": "/lv/apskavu-griesanas-kalkulators",
+      "destination": "/stirrup-tie-cutting-length-calculator",
       "permanent": true
     },
     {
       "source": "/lv/stirrup-tie-cutting-length-calculator.html",
-      "destination": "/lv/apskavu-griesanas-kalkulators",
+      "destination": "/stirrup-tie-cutting-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/distanceru-kalkulators",
+      "destination": "/rebar-chair-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/distanceru-kalkulators.html",
+      "destination": "/rebar-chair-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-chair-calculator",
-      "destination": "/lv/distanceru-kalkulators",
+      "destination": "/rebar-chair-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-chair-calculator.html",
-      "destination": "/lv/distanceru-kalkulators",
+      "destination": "/rebar-chair-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/sasaistes-stieples-kalkulators",
+      "destination": "/rebar-tie-wire-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/sasaistes-stieples-kalkulators.html",
+      "destination": "/rebar-tie-wire-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-tie-wire-calculator",
-      "destination": "/lv/sasaistes-stieples-kalkulators",
+      "destination": "/rebar-tie-wire-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-tie-wire-calculator.html",
-      "destination": "/lv/sasaistes-stieples-kalkulators",
+      "destination": "/rebar-tie-wire-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/kolonnas-stiegrojuma-kalkulators",
+      "destination": "/column-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/kolonnas-stiegrojuma-kalkulators.html",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/column-rebar-calculator",
-      "destination": "/lv/kolonnas-stiegrojuma-kalkulators",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/column-rebar-calculator.html",
-      "destination": "/lv/kolonnas-stiegrojuma-kalkulators",
+      "destination": "/column-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/sijas-stiegrojuma-kalkulators",
+      "destination": "/beam-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/sijas-stiegrojuma-kalkulators.html",
+      "destination": "/beam-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/beam-rebar-calculator",
-      "destination": "/lv/sijas-stiegrojuma-kalkulators",
+      "destination": "/beam-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/beam-rebar-calculator.html",
-      "destination": "/lv/sijas-stiegrojuma-kalkulators",
+      "destination": "/beam-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/sienas-stiegrojuma-kalkulators",
+      "destination": "/wall-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/sienas-stiegrojuma-kalkulators.html",
+      "destination": "/wall-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/wall-rebar-calculator",
-      "destination": "/lv/sienas-stiegrojuma-kalkulators",
+      "destination": "/wall-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/wall-rebar-calculator.html",
-      "destination": "/lv/sienas-stiegrojuma-kalkulators",
+      "destination": "/wall-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/baseina-stiegrojuma-kalkulators",
+      "destination": "/pool-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/baseina-stiegrojuma-kalkulators.html",
+      "destination": "/pool-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/pool-rebar-calculator",
-      "destination": "/lv/baseina-stiegrojuma-kalkulators",
+      "destination": "/pool-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lv/pool-rebar-calculator.html",
-      "destination": "/lv/baseina-stiegrojuma-kalkulators",
+      "destination": "/pool-rebar-calculator",
       "permanent": true
     },
     {
@@ -6511,83 +7331,98 @@
       "permanent": true
     },
     {
+      "source": "/lt",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/lt/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/lt/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/lt/svoris-skaiciuotuvai",
-      "destination": "/lt/armaturos-svorio-skaiciuotuvas",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/lt/svoris-skaiciuotuvai.html",
-      "destination": "/lt/armaturos-svorio-skaiciuotuvas",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-weight-calculators",
-      "destination": "/lt/armaturos-svorio-skaiciuotuvas",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-weight-calculators.html",
-      "destination": "/lt/armaturos-svorio-skaiciuotuvas",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/lt/kiekiai-skaiciuotuvai",
-      "destination": "/lt/plokstes-armaturos-skaiciuotuvas",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/kiekiai-skaiciuotuvai.html",
-      "destination": "/lt/plokstes-armaturos-skaiciuotuvas",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/concrete-rebar-estimating-calculators",
-      "destination": "/lt/plokstes-armaturos-skaiciuotuvas",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/concrete-rebar-estimating-calculators.html",
-      "destination": "/lt/plokstes-armaturos-skaiciuotuvas",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/detalizavimas-skaiciuotuvai",
-      "destination": "/lt/strypu-zingsnio-skaiciuotuvas",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/lt/detalizavimas-skaiciuotuvai.html",
-      "destination": "/lt/strypu-zingsnio-skaiciuotuvas",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-detailing-calculators",
-      "destination": "/lt/strypu-zingsnio-skaiciuotuvas",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-detailing-calculators.html",
-      "destination": "/lt/strypu-zingsnio-skaiciuotuvas",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/lt/elementai-skaiciuotuvai",
-      "destination": "/lt/kolonos-armaturos-skaiciuotuvas",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/elementai-skaiciuotuvai.html",
-      "destination": "/lt/kolonos-armaturos-skaiciuotuvas",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/structural-rebar-calculators",
-      "destination": "/lt/kolonos-armaturos-skaiciuotuvas",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/structural-rebar-calculators.html",
-      "destination": "/lt/kolonos-armaturos-skaiciuotuvas",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
@@ -6611,193 +7446,383 @@
       "permanent": true
     },
     {
+      "source": "/lt/armaturos-svorio-skaiciuotuvas",
+      "destination": "/rebar-weight-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/armaturos-svorio-skaiciuotuvas.html",
+      "destination": "/rebar-weight-calculator",
+      "permanent": true
+    },
+    {
       "source": "/lt/rebar-weight-calculator",
-      "destination": "/lt/armaturos-svorio-skaiciuotuvas",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-weight-calculator.html",
-      "destination": "/lt/armaturos-svorio-skaiciuotuvas",
+      "destination": "/rebar-weight-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/plieno-ploto-skaiciuotuvas-ast",
+      "destination": "/rebar-area-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/plieno-ploto-skaiciuotuvas-ast.html",
+      "destination": "/rebar-area-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-area-calculator",
-      "destination": "/lt/plieno-ploto-skaiciuotuvas-ast",
+      "destination": "/rebar-area-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-area-calculator.html",
-      "destination": "/lt/plieno-ploto-skaiciuotuvas-ast",
+      "destination": "/rebar-area-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/armaturos-kiekio-skaiciuotuvas",
+      "destination": "/rebar-quantity-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/armaturos-kiekio-skaiciuotuvas.html",
+      "destination": "/rebar-quantity-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-quantity-calculator",
-      "destination": "/lt/armaturos-kiekio-skaiciuotuvas",
+      "destination": "/rebar-quantity-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-quantity-calculator.html",
-      "destination": "/lt/armaturos-kiekio-skaiciuotuvas",
+      "destination": "/rebar-quantity-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/plokstes-armaturos-skaiciuotuvas",
+      "destination": "/concrete-slab-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/plokstes-armaturos-skaiciuotuvas.html",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/concrete-slab-rebar-calculator",
-      "destination": "/lt/plokstes-armaturos-skaiciuotuvas",
+      "destination": "/concrete-slab-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/concrete-slab-rebar-calculator.html",
-      "destination": "/lt/plokstes-armaturos-skaiciuotuvas",
+      "destination": "/concrete-slab-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/pamato-armaturos-skaiciuotuvas",
+      "destination": "/footing-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/pamato-armaturos-skaiciuotuvas.html",
+      "destination": "/footing-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/footing-rebar-calculator",
-      "destination": "/lt/pamato-armaturos-skaiciuotuvas",
+      "destination": "/footing-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/footing-rebar-calculator.html",
-      "destination": "/lt/pamato-armaturos-skaiciuotuvas",
+      "destination": "/footing-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/armaturos-tinklo-skaiciuotuvas",
+      "destination": "/rebar-mat-grid-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/armaturos-tinklo-skaiciuotuvas.html",
+      "destination": "/rebar-mat-grid-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-mat-grid-calculator",
-      "destination": "/lt/armaturos-tinklo-skaiciuotuvas",
+      "destination": "/rebar-mat-grid-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-mat-grid-calculator.html",
-      "destination": "/lt/armaturos-tinklo-skaiciuotuvas",
+      "destination": "/rebar-mat-grid-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/betono-ir-armaturos-skaiciuotuvas",
+      "destination": "/concrete-and-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/betono-ir-armaturos-skaiciuotuvas.html",
+      "destination": "/concrete-and-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/concrete-and-rebar-calculator",
-      "destination": "/lt/betono-ir-armaturos-skaiciuotuvas",
+      "destination": "/concrete-and-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/concrete-and-rebar-calculator.html",
-      "destination": "/lt/betono-ir-armaturos-skaiciuotuvas",
+      "destination": "/concrete-and-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/ivaziavimo-armaturos-skaiciuotuvas",
+      "destination": "/driveway-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/ivaziavimo-armaturos-skaiciuotuvas.html",
+      "destination": "/driveway-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/driveway-rebar-calculator",
-      "destination": "/lt/ivaziavimo-armaturos-skaiciuotuvas",
+      "destination": "/driveway-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/driveway-rebar-calculator.html",
-      "destination": "/lt/ivaziavimo-armaturos-skaiciuotuvas",
+      "destination": "/driveway-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/strypu-zingsnio-skaiciuotuvas",
+      "destination": "/rebar-spacing-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/strypu-zingsnio-skaiciuotuvas.html",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-spacing-calculator",
-      "destination": "/lt/strypu-zingsnio-skaiciuotuvas",
+      "destination": "/rebar-spacing-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-spacing-calculator.html",
-      "destination": "/lt/strypu-zingsnio-skaiciuotuvas",
+      "destination": "/rebar-spacing-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/inkaravimo-ilgio-skaiciuotuvas",
+      "destination": "/rebar-development-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/inkaravimo-ilgio-skaiciuotuvas.html",
+      "destination": "/rebar-development-length-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-development-length-calculator",
-      "destination": "/lt/inkaravimo-ilgio-skaiciuotuvas",
+      "destination": "/rebar-development-length-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-development-length-calculator.html",
-      "destination": "/lt/inkaravimo-ilgio-skaiciuotuvas",
+      "destination": "/rebar-development-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/sanduros-ilgio-skaiciuotuvas",
+      "destination": "/rebar-lap-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/sanduros-ilgio-skaiciuotuvas.html",
+      "destination": "/rebar-lap-length-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-lap-length-calculator",
-      "destination": "/lt/sanduros-ilgio-skaiciuotuvas",
+      "destination": "/rebar-lap-length-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-lap-length-calculator.html",
-      "destination": "/lt/sanduros-ilgio-skaiciuotuvas",
+      "destination": "/rebar-lap-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/kabliuku-lenkimu-ir-kirpimo-skaiciuotuvas",
+      "destination": "/rebar-hook-bend-cutting-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/kabliuku-lenkimu-ir-kirpimo-skaiciuotuvas.html",
+      "destination": "/rebar-hook-bend-cutting-length-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-hook-bend-cutting-length-calculator",
-      "destination": "/lt/kabliuku-lenkimu-ir-kirpimo-skaiciuotuvas",
+      "destination": "/rebar-hook-bend-cutting-length-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-hook-bend-cutting-length-calculator.html",
-      "destination": "/lt/kabliuku-lenkimu-ir-kirpimo-skaiciuotuvas",
+      "destination": "/rebar-hook-bend-cutting-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/apkabu-kirpimo-skaiciuotuvas",
+      "destination": "/stirrup-tie-cutting-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/apkabu-kirpimo-skaiciuotuvas.html",
+      "destination": "/stirrup-tie-cutting-length-calculator",
       "permanent": true
     },
     {
       "source": "/lt/stirrup-tie-cutting-length-calculator",
-      "destination": "/lt/apkabu-kirpimo-skaiciuotuvas",
+      "destination": "/stirrup-tie-cutting-length-calculator",
       "permanent": true
     },
     {
       "source": "/lt/stirrup-tie-cutting-length-calculator.html",
-      "destination": "/lt/apkabu-kirpimo-skaiciuotuvas",
+      "destination": "/stirrup-tie-cutting-length-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/fiksatoriu-skaiciuotuvas",
+      "destination": "/rebar-chair-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/fiksatoriu-skaiciuotuvas.html",
+      "destination": "/rebar-chair-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-chair-calculator",
-      "destination": "/lt/fiksatoriu-skaiciuotuvas",
+      "destination": "/rebar-chair-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-chair-calculator.html",
-      "destination": "/lt/fiksatoriu-skaiciuotuvas",
+      "destination": "/rebar-chair-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/risimo-vielos-skaiciuotuvas",
+      "destination": "/rebar-tie-wire-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/risimo-vielos-skaiciuotuvas.html",
+      "destination": "/rebar-tie-wire-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-tie-wire-calculator",
-      "destination": "/lt/risimo-vielos-skaiciuotuvas",
+      "destination": "/rebar-tie-wire-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-tie-wire-calculator.html",
-      "destination": "/lt/risimo-vielos-skaiciuotuvas",
+      "destination": "/rebar-tie-wire-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/kolonos-armaturos-skaiciuotuvas",
+      "destination": "/column-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/kolonos-armaturos-skaiciuotuvas.html",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/column-rebar-calculator",
-      "destination": "/lt/kolonos-armaturos-skaiciuotuvas",
+      "destination": "/column-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/column-rebar-calculator.html",
-      "destination": "/lt/kolonos-armaturos-skaiciuotuvas",
+      "destination": "/column-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/sijos-armaturos-skaiciuotuvas",
+      "destination": "/beam-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/sijos-armaturos-skaiciuotuvas.html",
+      "destination": "/beam-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/beam-rebar-calculator",
-      "destination": "/lt/sijos-armaturos-skaiciuotuvas",
+      "destination": "/beam-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/beam-rebar-calculator.html",
-      "destination": "/lt/sijos-armaturos-skaiciuotuvas",
+      "destination": "/beam-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/sienos-armaturos-skaiciuotuvas",
+      "destination": "/wall-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/sienos-armaturos-skaiciuotuvas.html",
+      "destination": "/wall-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/wall-rebar-calculator",
-      "destination": "/lt/sienos-armaturos-skaiciuotuvas",
+      "destination": "/wall-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/wall-rebar-calculator.html",
-      "destination": "/lt/sienos-armaturos-skaiciuotuvas",
+      "destination": "/wall-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/baseino-armaturos-skaiciuotuvas",
+      "destination": "/pool-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/baseino-armaturos-skaiciuotuvas.html",
+      "destination": "/pool-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/pool-rebar-calculator",
-      "destination": "/lt/baseino-armaturos-skaiciuotuvas",
+      "destination": "/pool-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/lt/pool-rebar-calculator.html",
-      "destination": "/lt/baseino-armaturos-skaiciuotuvas",
+      "destination": "/pool-rebar-calculator",
       "permanent": true
     },
     {
