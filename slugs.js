@@ -157,9 +157,7 @@ window.REBAR_SLUGS = {
     "column": "kolomwapening-calculator",
     "beam": "balkwapening-calculator",
     "wall": "wandwapening-calculator",
-    "pool": "zwembadwapening-calculator",
-    "cost": "wapeningskosten-calculator",
-    "tonnage": "wapeningstonnage-calculator"
+    "pool": "zwembadwapening-calculator"
   },
   "pl": {
     "weight": "kalkulator-masy-zbrojenia",
@@ -180,9 +178,7 @@ window.REBAR_SLUGS = {
     "column": "kalkulator-zbrojenia-slupa",
     "beam": "kalkulator-zbrojenia-belki",
     "wall": "kalkulator-zbrojenia-sciany",
-    "pool": "kalkulator-zbrojenia-basenu",
-    "cost": "kalkulator-kosztu-zbrojenia",
-    "tonnage": "kalkulator-tonazu-zbrojenia"
+    "pool": "kalkulator-zbrojenia-basenu"
   },
   "ro": {
     "weight": "calculator-greutate-armatura",
@@ -203,13 +199,9 @@ window.REBAR_SLUGS = {
     "column": "calculator-armatura-stalp",
     "beam": "calculator-armatura-grinda",
     "wall": "calculator-armatura-perete",
-    "pool": "calculator-armatura-piscina",
-    "cost": "calculator-cost-armatura",
-    "tonnage": "calculator-tonaj-armatura"
+    "pool": "calculator-armatura-piscina"
   },
   "sv": {
-    "weight": "armeringsviktkalkylator",
-    "area": "staalareakalkylator-ast",
     "quantity": "armeringsmaengdskalkylator",
     "slab": "plattarmeringskalkylator",
     "footing": "grundarmeringskalkylator",
@@ -223,12 +215,7 @@ window.REBAR_SLUGS = {
     "stirrup": "bygelkapkalkylator",
     "chair": "distanskalkylator",
     "tiewire": "bindtraadskalkylator",
-    "column": "pelararmeringskalkylator",
-    "beam": "balkarmeringskalkylator",
-    "wall": "vaeggarmeringskalkylator",
-    "pool": "poolarmeringskalkylator",
-    "cost": "armeringskostnadskalkylator",
-    "tonnage": "armeringstonnagekalkylator"
+    "column": "pelararmeringskalkylator"
   },
   "cs": {
     "weight": "kalkulator-hmotnosti-vyztuze",
@@ -249,12 +236,9 @@ window.REBAR_SLUGS = {
     "column": "kalkulator-vyztuze-sloupu",
     "beam": "kalkulator-vyztuze-nosniku",
     "wall": "kalkulator-vyztuze-steny",
-    "pool": "kalkulator-vyztuze-bazenu",
-    "cost": "kalkulator-ceny-vyztuze",
-    "tonnage": "kalkulator-tonaze-vyztuze"
+    "pool": "kalkulator-vyztuze-bazenu"
   },
   "da": {
-    "weight": "armeringsvaegt-beregner",
     "area": "staalareal-beregner-ast",
     "quantity": "armeringsmaengde-beregner",
     "slab": "pladearmering-beregner",
@@ -272,9 +256,7 @@ window.REBAR_SLUGS = {
     "column": "soejlearmering-beregner",
     "beam": "bjaelkearmering-beregner",
     "wall": "vaegarmering-beregner",
-    "pool": "poolarmering-beregner",
-    "cost": "armeringspris-beregner",
-    "tonnage": "armeringstonnage-beregner"
+    "pool": "poolarmering-beregner"
   },
   "el": {
     "weight": "ypologistis-varous-oplismou",
@@ -295,9 +277,7 @@ window.REBAR_SLUGS = {
     "column": "ypologistis-oplismou-ypostylomatos",
     "beam": "ypologistis-oplismou-dokou",
     "wall": "ypologistis-oplismou-toichou",
-    "pool": "ypologistis-oplismou-pisinas",
-    "cost": "ypologistis-kostous-oplismou",
-    "tonnage": "ypologistis-tonon-oplismou"
+    "pool": "ypologistis-oplismou-pisinas"
   },
   "hu": {
     "weight": "vasalas-toemeg-kalkulator",
@@ -318,12 +298,9 @@ window.REBAR_SLUGS = {
     "column": "oszlop-vasalas-kalkulator",
     "beam": "gerenda-vasalas-kalkulator",
     "wall": "fal-vasalas-kalkulator",
-    "pool": "medence-vasalas-kalkulator",
-    "cost": "vasalas-koeltseg-kalkulator",
-    "tonnage": "vasalas-tonna-kalkulator"
+    "pool": "medence-vasalas-kalkulator"
   },
   "fi": {
-    "weight": "raudoituksen-painolaskuri",
     "area": "teraespinta-alan-laskuri-ast",
     "quantity": "raudoitusmaeaeraen-laskuri",
     "slab": "laatan-raudoituslaskuri",
@@ -338,12 +315,7 @@ window.REBAR_SLUGS = {
     "stirrup": "hakojen-katkaisulaskuri",
     "chair": "vaelikelaskuri",
     "tiewire": "sidontalangan-laskuri",
-    "column": "pilarin-raudoituslaskuri",
-    "beam": "palkin-raudoituslaskuri",
-    "wall": "seinaen-raudoituslaskuri",
-    "pool": "altaan-raudoituslaskuri",
-    "cost": "raudoituksen-hintalaskuri",
-    "tonnage": "raudoituksen-tonnilaskuri"
+    "column": "pilarin-raudoituslaskuri"
   },
   "bg": {
     "weight": "kalkulator-za-teglo-na-armirovka",
@@ -387,9 +359,7 @@ window.REBAR_SLUGS = {
     "column": "kalkulator-armature-stupa",
     "beam": "kalkulator-armature-grede",
     "wall": "kalkulator-armature-zida",
-    "pool": "kalkulator-armature-bazena",
-    "cost": "kalkulator-troska-armature",
-    "tonnage": "kalkulator-tonaze-armature"
+    "pool": "kalkulator-armature-bazena"
   },
   "sk": {
     "weight": "kalkulacka-hmotnosti-vystuze",
@@ -410,9 +380,7 @@ window.REBAR_SLUGS = {
     "column": "kalkulacka-vystuze-stlpa",
     "beam": "kalkulacka-vystuze-nosnika",
     "wall": "kalkulacka-vystuze-steny",
-    "pool": "kalkulacka-vystuze-bazena",
-    "cost": "kalkulacka-ceny-vystuze",
-    "tonnage": "kalkulacka-tonaze-vystuze"
+    "pool": "kalkulacka-vystuze-bazena"
   },
   "sl": {
     "weight": "kalkulator-teze-armature",
@@ -433,9 +401,7 @@ window.REBAR_SLUGS = {
     "column": "kalkulator-armature-stebra",
     "beam": "kalkulator-armature-nosilca",
     "wall": "kalkulator-armature-stene",
-    "pool": "kalkulator-armature-bazena",
-    "cost": "kalkulator-stroska-armature",
-    "tonnage": "kalkulator-tonaze-armature"
+    "pool": "kalkulator-armature-bazena"
   },
   "et": {
     "weight": "sarruse-kaalu-kalkulaator",
@@ -456,9 +422,7 @@ window.REBAR_SLUGS = {
     "column": "samba-sarruse-kalkulaator",
     "beam": "tala-sarruse-kalkulaator",
     "wall": "seina-sarruse-kalkulaator",
-    "pool": "basseini-sarruse-kalkulaator",
-    "cost": "sarruse-maksumuse-kalkulaator",
-    "tonnage": "sarruse-tonnaazi-kalkulaator"
+    "pool": "basseini-sarruse-kalkulaator"
   },
   "lv": {
     "weight": "stiegrojuma-svara-kalkulators",
@@ -479,9 +443,7 @@ window.REBAR_SLUGS = {
     "column": "kolonnas-stiegrojuma-kalkulators",
     "beam": "sijas-stiegrojuma-kalkulators",
     "wall": "sienas-stiegrojuma-kalkulators",
-    "pool": "baseina-stiegrojuma-kalkulators",
-    "cost": "stiegrojuma-izmaksu-kalkulators",
-    "tonnage": "stiegrojuma-tonnazas-kalkulators"
+    "pool": "baseina-stiegrojuma-kalkulators"
   },
   "lt": {
     "weight": "armaturos-svorio-skaiciuotuvas",
@@ -502,9 +464,7 @@ window.REBAR_SLUGS = {
     "column": "kolonos-armaturos-skaiciuotuvas",
     "beam": "sijos-armaturos-skaiciuotuvas",
     "wall": "sienos-armaturos-skaiciuotuvas",
-    "pool": "baseino-armaturos-skaiciuotuvas",
-    "cost": "armaturos-kainos-skaiciuotuvas",
-    "tonnage": "armaturos-tonazo-skaiciuotuvas"
+    "pool": "baseino-armaturos-skaiciuotuvas"
   },
   "weight": "rebar-weight-calculator",
   "area": "rebar-area-calculator",

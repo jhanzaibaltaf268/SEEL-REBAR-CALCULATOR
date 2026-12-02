@@ -1562,22 +1562,22 @@
     },
     {
       "source": "/nl/commercieel-calculators",
-      "destination": "/nl/wapeningskosten-calculator",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/nl/commercieel-calculators.html",
-      "destination": "/nl/wapeningskosten-calculator",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/nl/rebar-cost-tonnage-calculators",
-      "destination": "/nl/wapeningskosten-calculator",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/nl/rebar-cost-tonnage-calculators.html",
-      "destination": "/nl/wapeningskosten-calculator",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
@@ -1771,23 +1771,43 @@
       "permanent": true
     },
     {
+      "source": "/nl/wapeningskosten-calculator",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/nl/wapeningskosten-calculator.html",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
       "source": "/nl/rebar-cost-calculator",
-      "destination": "/nl/wapeningskosten-calculator",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/nl/rebar-cost-calculator.html",
-      "destination": "/nl/wapeningskosten-calculator",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/nl/wapeningstonnage-calculator",
+      "destination": "/rebar-tonnage-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/nl/wapeningstonnage-calculator.html",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/nl/rebar-tonnage-calculator",
-      "destination": "/nl/wapeningstonnage-calculator",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/nl/rebar-tonnage-calculator.html",
-      "destination": "/nl/wapeningstonnage-calculator",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
@@ -1872,22 +1892,22 @@
     },
     {
       "source": "/pl/handlowe-kalkulatory",
-      "destination": "/pl/kalkulator-kosztu-zbrojenia",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/pl/handlowe-kalkulatory.html",
-      "destination": "/pl/kalkulator-kosztu-zbrojenia",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/pl/rebar-cost-tonnage-calculators",
-      "destination": "/pl/kalkulator-kosztu-zbrojenia",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/pl/rebar-cost-tonnage-calculators.html",
-      "destination": "/pl/kalkulator-kosztu-zbrojenia",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
@@ -2081,23 +2101,43 @@
       "permanent": true
     },
     {
+      "source": "/pl/kalkulator-kosztu-zbrojenia",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/pl/kalkulator-kosztu-zbrojenia.html",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
       "source": "/pl/rebar-cost-calculator",
-      "destination": "/pl/kalkulator-kosztu-zbrojenia",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/pl/rebar-cost-calculator.html",
-      "destination": "/pl/kalkulator-kosztu-zbrojenia",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/pl/kalkulator-tonazu-zbrojenia",
+      "destination": "/rebar-tonnage-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/pl/kalkulator-tonazu-zbrojenia.html",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/pl/rebar-tonnage-calculator",
-      "destination": "/pl/kalkulator-tonazu-zbrojenia",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/pl/rebar-tonnage-calculator.html",
-      "destination": "/pl/kalkulator-tonazu-zbrojenia",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
@@ -2182,22 +2222,22 @@
     },
     {
       "source": "/ro/comercial-calculatoare",
-      "destination": "/ro/calculator-cost-armatura",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/ro/comercial-calculatoare.html",
-      "destination": "/ro/calculator-cost-armatura",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-cost-tonnage-calculators",
-      "destination": "/ro/calculator-cost-armatura",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-cost-tonnage-calculators.html",
-      "destination": "/ro/calculator-cost-armatura",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
@@ -2391,43 +2431,63 @@
       "permanent": true
     },
     {
+      "source": "/ro/calculator-cost-armatura",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-cost-armatura.html",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
       "source": "/ro/rebar-cost-calculator",
-      "destination": "/ro/calculator-cost-armatura",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-cost-calculator.html",
-      "destination": "/ro/calculator-cost-armatura",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-tonaj-armatura",
+      "destination": "/rebar-tonnage-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/ro/calculator-tonaj-armatura.html",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-tonnage-calculator",
-      "destination": "/ro/calculator-tonaj-armatura",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/ro/rebar-tonnage-calculator.html",
-      "destination": "/ro/calculator-tonaj-armatura",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/sv/vikt-kalkylatorer",
-      "destination": "/sv/armeringsviktkalkylator",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/sv/vikt-kalkylatorer.html",
-      "destination": "/sv/armeringsviktkalkylator",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/sv/rebar-weight-calculators",
-      "destination": "/sv/armeringsviktkalkylator",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/sv/rebar-weight-calculators.html",
-      "destination": "/sv/armeringsviktkalkylator",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
@@ -2492,42 +2552,62 @@
     },
     {
       "source": "/sv/kommersiellt-kalkylatorer",
-      "destination": "/sv/armeringskostnadskalkylator",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/sv/kommersiellt-kalkylatorer.html",
-      "destination": "/sv/armeringskostnadskalkylator",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/sv/rebar-cost-tonnage-calculators",
-      "destination": "/sv/armeringskostnadskalkylator",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/sv/rebar-cost-tonnage-calculators.html",
-      "destination": "/sv/armeringskostnadskalkylator",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/sv/armeringsviktkalkylator",
+      "destination": "/rebar-weight-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/sv/armeringsviktkalkylator.html",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/sv/rebar-weight-calculator",
-      "destination": "/sv/armeringsviktkalkylator",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/sv/rebar-weight-calculator.html",
-      "destination": "/sv/armeringsviktkalkylator",
+      "destination": "/rebar-weight-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/sv/staalareakalkylator-ast",
+      "destination": "/rebar-area-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/sv/staalareakalkylator-ast.html",
+      "destination": "/rebar-area-calculator",
       "permanent": true
     },
     {
       "source": "/sv/rebar-area-calculator",
-      "destination": "/sv/staalareakalkylator-ast",
+      "destination": "/rebar-area-calculator",
       "permanent": true
     },
     {
       "source": "/sv/rebar-area-calculator.html",
-      "destination": "/sv/staalareakalkylator-ast",
+      "destination": "/rebar-area-calculator",
       "permanent": true
     },
     {
@@ -2671,53 +2751,103 @@
       "permanent": true
     },
     {
+      "source": "/sv/balkarmeringskalkylator",
+      "destination": "/beam-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/sv/balkarmeringskalkylator.html",
+      "destination": "/beam-rebar-calculator",
+      "permanent": true
+    },
+    {
       "source": "/sv/beam-rebar-calculator",
-      "destination": "/sv/balkarmeringskalkylator",
+      "destination": "/beam-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/sv/beam-rebar-calculator.html",
-      "destination": "/sv/balkarmeringskalkylator",
+      "destination": "/beam-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/sv/vaeggarmeringskalkylator",
+      "destination": "/wall-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/sv/vaeggarmeringskalkylator.html",
+      "destination": "/wall-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/sv/wall-rebar-calculator",
-      "destination": "/sv/vaeggarmeringskalkylator",
+      "destination": "/wall-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/sv/wall-rebar-calculator.html",
-      "destination": "/sv/vaeggarmeringskalkylator",
+      "destination": "/wall-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/sv/poolarmeringskalkylator",
+      "destination": "/pool-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/sv/poolarmeringskalkylator.html",
+      "destination": "/pool-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/sv/pool-rebar-calculator",
-      "destination": "/sv/poolarmeringskalkylator",
+      "destination": "/pool-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/sv/pool-rebar-calculator.html",
-      "destination": "/sv/poolarmeringskalkylator",
+      "destination": "/pool-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/sv/armeringskostnadskalkylator",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/sv/armeringskostnadskalkylator.html",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/sv/rebar-cost-calculator",
-      "destination": "/sv/armeringskostnadskalkylator",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/sv/rebar-cost-calculator.html",
-      "destination": "/sv/armeringskostnadskalkylator",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/sv/armeringstonnagekalkylator",
+      "destination": "/rebar-tonnage-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/sv/armeringstonnagekalkylator.html",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/sv/rebar-tonnage-calculator",
-      "destination": "/sv/armeringstonnagekalkylator",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/sv/rebar-tonnage-calculator.html",
-      "destination": "/sv/armeringstonnagekalkylator",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
@@ -2802,22 +2932,22 @@
     },
     {
       "source": "/cs/obchodni-kalkulacky",
-      "destination": "/cs/kalkulator-ceny-vyztuze",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/cs/obchodni-kalkulacky.html",
-      "destination": "/cs/kalkulator-ceny-vyztuze",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/cs/rebar-cost-tonnage-calculators",
-      "destination": "/cs/kalkulator-ceny-vyztuze",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/cs/rebar-cost-tonnage-calculators.html",
-      "destination": "/cs/kalkulator-ceny-vyztuze",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
@@ -3011,43 +3141,63 @@
       "permanent": true
     },
     {
+      "source": "/cs/kalkulator-ceny-vyztuze",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/cs/kalkulator-ceny-vyztuze.html",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
       "source": "/cs/rebar-cost-calculator",
-      "destination": "/cs/kalkulator-ceny-vyztuze",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/cs/rebar-cost-calculator.html",
-      "destination": "/cs/kalkulator-ceny-vyztuze",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/cs/kalkulator-tonaze-vyztuze",
+      "destination": "/rebar-tonnage-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/cs/kalkulator-tonaze-vyztuze.html",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/cs/rebar-tonnage-calculator",
-      "destination": "/cs/kalkulator-tonaze-vyztuze",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/cs/rebar-tonnage-calculator.html",
-      "destination": "/cs/kalkulator-tonaze-vyztuze",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/da/vaegt-beregnere",
-      "destination": "/da/armeringsvaegt-beregner",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/da/vaegt-beregnere.html",
-      "destination": "/da/armeringsvaegt-beregner",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/da/rebar-weight-calculators",
-      "destination": "/da/armeringsvaegt-beregner",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/da/rebar-weight-calculators.html",
-      "destination": "/da/armeringsvaegt-beregner",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
@@ -3112,32 +3262,42 @@
     },
     {
       "source": "/da/kommercielt-beregnere",
-      "destination": "/da/armeringspris-beregner",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/da/kommercielt-beregnere.html",
-      "destination": "/da/armeringspris-beregner",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/da/rebar-cost-tonnage-calculators",
-      "destination": "/da/armeringspris-beregner",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/da/rebar-cost-tonnage-calculators.html",
-      "destination": "/da/armeringspris-beregner",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/da/armeringsvaegt-beregner",
+      "destination": "/rebar-weight-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/da/armeringsvaegt-beregner.html",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/da/rebar-weight-calculator",
-      "destination": "/da/armeringsvaegt-beregner",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/da/rebar-weight-calculator.html",
-      "destination": "/da/armeringsvaegt-beregner",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
@@ -3321,23 +3481,43 @@
       "permanent": true
     },
     {
+      "source": "/da/armeringspris-beregner",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/da/armeringspris-beregner.html",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
       "source": "/da/rebar-cost-calculator",
-      "destination": "/da/armeringspris-beregner",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/da/rebar-cost-calculator.html",
-      "destination": "/da/armeringspris-beregner",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/da/armeringstonnage-beregner",
+      "destination": "/rebar-tonnage-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/da/armeringstonnage-beregner.html",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/da/rebar-tonnage-calculator",
-      "destination": "/da/armeringstonnage-beregner",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/da/rebar-tonnage-calculator.html",
-      "destination": "/da/armeringstonnage-beregner",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
@@ -3422,22 +3602,22 @@
     },
     {
       "source": "/el/emporika-ypologistes",
-      "destination": "/el/ypologistis-kostous-oplismou",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/el/emporika-ypologistes.html",
-      "destination": "/el/ypologistis-kostous-oplismou",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/el/rebar-cost-tonnage-calculators",
-      "destination": "/el/ypologistis-kostous-oplismou",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/el/rebar-cost-tonnage-calculators.html",
-      "destination": "/el/ypologistis-kostous-oplismou",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
@@ -3631,23 +3811,43 @@
       "permanent": true
     },
     {
+      "source": "/el/ypologistis-kostous-oplismou",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/el/ypologistis-kostous-oplismou.html",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
       "source": "/el/rebar-cost-calculator",
-      "destination": "/el/ypologistis-kostous-oplismou",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/el/rebar-cost-calculator.html",
-      "destination": "/el/ypologistis-kostous-oplismou",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/el/ypologistis-tonon-oplismou",
+      "destination": "/rebar-tonnage-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/el/ypologistis-tonon-oplismou.html",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/el/rebar-tonnage-calculator",
-      "destination": "/el/ypologistis-tonon-oplismou",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/el/rebar-tonnage-calculator.html",
-      "destination": "/el/ypologistis-tonon-oplismou",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
@@ -3732,22 +3932,22 @@
     },
     {
       "source": "/hu/kereskedelmi-kalkulatorok",
-      "destination": "/hu/vasalas-koeltseg-kalkulator",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/hu/kereskedelmi-kalkulatorok.html",
-      "destination": "/hu/vasalas-koeltseg-kalkulator",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-cost-tonnage-calculators",
-      "destination": "/hu/vasalas-koeltseg-kalkulator",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-cost-tonnage-calculators.html",
-      "destination": "/hu/vasalas-koeltseg-kalkulator",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
@@ -3941,43 +4141,63 @@
       "permanent": true
     },
     {
+      "source": "/hu/vasalas-koeltseg-kalkulator",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/vasalas-koeltseg-kalkulator.html",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
       "source": "/hu/rebar-cost-calculator",
-      "destination": "/hu/vasalas-koeltseg-kalkulator",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-cost-calculator.html",
-      "destination": "/hu/vasalas-koeltseg-kalkulator",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/vasalas-tonna-kalkulator",
+      "destination": "/rebar-tonnage-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hu/vasalas-tonna-kalkulator.html",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-tonnage-calculator",
-      "destination": "/hu/vasalas-tonna-kalkulator",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/hu/rebar-tonnage-calculator.html",
-      "destination": "/hu/vasalas-tonna-kalkulator",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/fi/paino-laskurit",
-      "destination": "/fi/raudoituksen-painolaskuri",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/fi/paino-laskurit.html",
-      "destination": "/fi/raudoituksen-painolaskuri",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/fi/rebar-weight-calculators",
-      "destination": "/fi/raudoituksen-painolaskuri",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/fi/rebar-weight-calculators.html",
-      "destination": "/fi/raudoituksen-painolaskuri",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
@@ -4042,32 +4262,42 @@
     },
     {
       "source": "/fi/kaupallinen-laskurit",
-      "destination": "/fi/raudoituksen-hintalaskuri",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/fi/kaupallinen-laskurit.html",
-      "destination": "/fi/raudoituksen-hintalaskuri",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/fi/rebar-cost-tonnage-calculators",
-      "destination": "/fi/raudoituksen-hintalaskuri",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/fi/rebar-cost-tonnage-calculators.html",
-      "destination": "/fi/raudoituksen-hintalaskuri",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/fi/raudoituksen-painolaskuri",
+      "destination": "/rebar-weight-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/fi/raudoituksen-painolaskuri.html",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/fi/rebar-weight-calculator",
-      "destination": "/fi/raudoituksen-painolaskuri",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
       "source": "/fi/rebar-weight-calculator.html",
-      "destination": "/fi/raudoituksen-painolaskuri",
+      "destination": "/rebar-weight-calculator",
       "permanent": true
     },
     {
@@ -4221,53 +4451,103 @@
       "permanent": true
     },
     {
+      "source": "/fi/palkin-raudoituslaskuri",
+      "destination": "/beam-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/fi/palkin-raudoituslaskuri.html",
+      "destination": "/beam-rebar-calculator",
+      "permanent": true
+    },
+    {
       "source": "/fi/beam-rebar-calculator",
-      "destination": "/fi/palkin-raudoituslaskuri",
+      "destination": "/beam-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/fi/beam-rebar-calculator.html",
-      "destination": "/fi/palkin-raudoituslaskuri",
+      "destination": "/beam-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/fi/seinaen-raudoituslaskuri",
+      "destination": "/wall-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/fi/seinaen-raudoituslaskuri.html",
+      "destination": "/wall-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/fi/wall-rebar-calculator",
-      "destination": "/fi/seinaen-raudoituslaskuri",
+      "destination": "/wall-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/fi/wall-rebar-calculator.html",
-      "destination": "/fi/seinaen-raudoituslaskuri",
+      "destination": "/wall-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/fi/altaan-raudoituslaskuri",
+      "destination": "/pool-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/fi/altaan-raudoituslaskuri.html",
+      "destination": "/pool-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/fi/pool-rebar-calculator",
-      "destination": "/fi/altaan-raudoituslaskuri",
+      "destination": "/pool-rebar-calculator",
       "permanent": true
     },
     {
       "source": "/fi/pool-rebar-calculator.html",
-      "destination": "/fi/altaan-raudoituslaskuri",
+      "destination": "/pool-rebar-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/fi/raudoituksen-hintalaskuri",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/fi/raudoituksen-hintalaskuri.html",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/fi/rebar-cost-calculator",
-      "destination": "/fi/raudoituksen-hintalaskuri",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/fi/rebar-cost-calculator.html",
-      "destination": "/fi/raudoituksen-hintalaskuri",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/fi/raudoituksen-tonnilaskuri",
+      "destination": "/rebar-tonnage-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/fi/raudoituksen-tonnilaskuri.html",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/fi/rebar-tonnage-calculator",
-      "destination": "/fi/raudoituksen-tonnilaskuri",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/fi/rebar-tonnage-calculator.html",
-      "destination": "/fi/raudoituksen-tonnilaskuri",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
@@ -4662,22 +4942,22 @@
     },
     {
       "source": "/hr/komercijalno-kalkulatori",
-      "destination": "/hr/kalkulator-troska-armature",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/hr/komercijalno-kalkulatori.html",
-      "destination": "/hr/kalkulator-troska-armature",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/hr/rebar-cost-tonnage-calculators",
-      "destination": "/hr/kalkulator-troska-armature",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/hr/rebar-cost-tonnage-calculators.html",
-      "destination": "/hr/kalkulator-troska-armature",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
@@ -4871,23 +5151,43 @@
       "permanent": true
     },
     {
+      "source": "/hr/kalkulator-troska-armature",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hr/kalkulator-troska-armature.html",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
       "source": "/hr/rebar-cost-calculator",
-      "destination": "/hr/kalkulator-troska-armature",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/hr/rebar-cost-calculator.html",
-      "destination": "/hr/kalkulator-troska-armature",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hr/kalkulator-tonaze-armature",
+      "destination": "/rebar-tonnage-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/hr/kalkulator-tonaze-armature.html",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/hr/rebar-tonnage-calculator",
-      "destination": "/hr/kalkulator-tonaze-armature",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/hr/rebar-tonnage-calculator.html",
-      "destination": "/hr/kalkulator-tonaze-armature",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
@@ -4972,22 +5272,22 @@
     },
     {
       "source": "/sk/obchodne-kalkulacky",
-      "destination": "/sk/kalkulacka-ceny-vystuze",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/sk/obchodne-kalkulacky.html",
-      "destination": "/sk/kalkulacka-ceny-vystuze",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/sk/rebar-cost-tonnage-calculators",
-      "destination": "/sk/kalkulacka-ceny-vystuze",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/sk/rebar-cost-tonnage-calculators.html",
-      "destination": "/sk/kalkulacka-ceny-vystuze",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
@@ -5181,23 +5481,43 @@
       "permanent": true
     },
     {
+      "source": "/sk/kalkulacka-ceny-vystuze",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/sk/kalkulacka-ceny-vystuze.html",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
       "source": "/sk/rebar-cost-calculator",
-      "destination": "/sk/kalkulacka-ceny-vystuze",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/sk/rebar-cost-calculator.html",
-      "destination": "/sk/kalkulacka-ceny-vystuze",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/sk/kalkulacka-tonaze-vystuze",
+      "destination": "/rebar-tonnage-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/sk/kalkulacka-tonaze-vystuze.html",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/sk/rebar-tonnage-calculator",
-      "destination": "/sk/kalkulacka-tonaze-vystuze",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/sk/rebar-tonnage-calculator.html",
-      "destination": "/sk/kalkulacka-tonaze-vystuze",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
@@ -5282,22 +5602,22 @@
     },
     {
       "source": "/sl/komercialno-kalkulatorji",
-      "destination": "/sl/kalkulator-stroska-armature",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/sl/komercialno-kalkulatorji.html",
-      "destination": "/sl/kalkulator-stroska-armature",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/sl/rebar-cost-tonnage-calculators",
-      "destination": "/sl/kalkulator-stroska-armature",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/sl/rebar-cost-tonnage-calculators.html",
-      "destination": "/sl/kalkulator-stroska-armature",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
@@ -5491,23 +5811,43 @@
       "permanent": true
     },
     {
+      "source": "/sl/kalkulator-stroska-armature",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/sl/kalkulator-stroska-armature.html",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
       "source": "/sl/rebar-cost-calculator",
-      "destination": "/sl/kalkulator-stroska-armature",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/sl/rebar-cost-calculator.html",
-      "destination": "/sl/kalkulator-stroska-armature",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/sl/kalkulator-tonaze-armature",
+      "destination": "/rebar-tonnage-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/sl/kalkulator-tonaze-armature.html",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/sl/rebar-tonnage-calculator",
-      "destination": "/sl/kalkulator-tonaze-armature",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/sl/rebar-tonnage-calculator.html",
-      "destination": "/sl/kalkulator-tonaze-armature",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
@@ -5592,22 +5932,22 @@
     },
     {
       "source": "/et/aeriline-kalkulaatorid",
-      "destination": "/et/sarruse-maksumuse-kalkulaator",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/et/aeriline-kalkulaatorid.html",
-      "destination": "/et/sarruse-maksumuse-kalkulaator",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-cost-tonnage-calculators",
-      "destination": "/et/sarruse-maksumuse-kalkulaator",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-cost-tonnage-calculators.html",
-      "destination": "/et/sarruse-maksumuse-kalkulaator",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
@@ -5801,23 +6141,43 @@
       "permanent": true
     },
     {
+      "source": "/et/sarruse-maksumuse-kalkulaator",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/sarruse-maksumuse-kalkulaator.html",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
       "source": "/et/rebar-cost-calculator",
-      "destination": "/et/sarruse-maksumuse-kalkulaator",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-cost-calculator.html",
-      "destination": "/et/sarruse-maksumuse-kalkulaator",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/sarruse-tonnaazi-kalkulaator",
+      "destination": "/rebar-tonnage-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/et/sarruse-tonnaazi-kalkulaator.html",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-tonnage-calculator",
-      "destination": "/et/sarruse-tonnaazi-kalkulaator",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/et/rebar-tonnage-calculator.html",
-      "destination": "/et/sarruse-tonnaazi-kalkulaator",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
@@ -5902,22 +6262,22 @@
     },
     {
       "source": "/lv/komercials-kalkulatori",
-      "destination": "/lv/stiegrojuma-izmaksu-kalkulators",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/lv/komercials-kalkulatori.html",
-      "destination": "/lv/stiegrojuma-izmaksu-kalkulators",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-cost-tonnage-calculators",
-      "destination": "/lv/stiegrojuma-izmaksu-kalkulators",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-cost-tonnage-calculators.html",
-      "destination": "/lv/stiegrojuma-izmaksu-kalkulators",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
@@ -6111,23 +6471,43 @@
       "permanent": true
     },
     {
+      "source": "/lv/stiegrojuma-izmaksu-kalkulators",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/stiegrojuma-izmaksu-kalkulators.html",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
       "source": "/lv/rebar-cost-calculator",
-      "destination": "/lv/stiegrojuma-izmaksu-kalkulators",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-cost-calculator.html",
-      "destination": "/lv/stiegrojuma-izmaksu-kalkulators",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/stiegrojuma-tonnazas-kalkulators",
+      "destination": "/rebar-tonnage-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lv/stiegrojuma-tonnazas-kalkulators.html",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-tonnage-calculator",
-      "destination": "/lv/stiegrojuma-tonnazas-kalkulators",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/lv/rebar-tonnage-calculator.html",
-      "destination": "/lv/stiegrojuma-tonnazas-kalkulators",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
@@ -6212,22 +6592,22 @@
     },
     {
       "source": "/lt/komercinis-skaiciuotuvai",
-      "destination": "/lt/armaturos-kainos-skaiciuotuvas",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/lt/komercinis-skaiciuotuvai.html",
-      "destination": "/lt/armaturos-kainos-skaiciuotuvas",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-cost-tonnage-calculators",
-      "destination": "/lt/armaturos-kainos-skaiciuotuvas",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-cost-tonnage-calculators.html",
-      "destination": "/lt/armaturos-kainos-skaiciuotuvas",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
@@ -6421,23 +6801,43 @@
       "permanent": true
     },
     {
+      "source": "/lt/armaturos-kainos-skaiciuotuvas",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/armaturos-kainos-skaiciuotuvas.html",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
       "source": "/lt/rebar-cost-calculator",
-      "destination": "/lt/armaturos-kainos-skaiciuotuvas",
+      "destination": "/rebar-cost-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-cost-calculator.html",
-      "destination": "/lt/armaturos-kainos-skaiciuotuvas",
+      "destination": "/rebar-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/armaturos-tonazo-skaiciuotuvas",
+      "destination": "/rebar-tonnage-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/lt/armaturos-tonazo-skaiciuotuvas.html",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-tonnage-calculator",
-      "destination": "/lt/armaturos-tonazo-skaiciuotuvas",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     },
     {
       "source": "/lt/rebar-tonnage-calculator.html",
-      "destination": "/lt/armaturos-tonazo-skaiciuotuvas",
+      "destination": "/rebar-tonnage-calculator",
       "permanent": true
     }
   ]

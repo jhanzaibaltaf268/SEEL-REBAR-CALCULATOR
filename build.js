@@ -4102,6 +4102,25 @@ PAGES.forEach(p => {
 /* ---------- i18n ---------- */
 const I = require("./i18n.js");
 const { LANGS, CALC, UI, TPL, G } = I;
+
+/* ---- Phase 3 (2026-12-02): locale tool pages that 301 to their EN twin ----
+   Keyed by page id -> locales whose page is redirected away. Each entry is a
+   tool page that is BOTH thin (<50% of its EN twin words) AND zero-volume on
+   both Keyword Planner and Semrush (Phase 2, 2026-12-02). These pages are NOT
+   generated, NOT in the sitemap, and NOT linked anywhere: no hreflang, no
+   header language link, no tabs/footer/related/workflow card, no slug-map entry.
+   Source of truth: locale-audit-2026-12-02/phase3-redirect-remove-list-2026-12-02.xlsx,
+   sheet "Decisions (49)", the 40 REDIRECT 301 rows. Sheet 2/3 are NOT applied. */
+const PHASE3_REDIRECTED = {
+  cost:    new Set(["sv", "fi", "da", "et", "nl", "hr", "lt", "sk", "cs", "lv", "pl", "el", "hu", "ro", "sl"]),
+  tonnage: new Set(["sv", "fi", "da", "et", "nl", "hr", "lt", "sk", "cs", "lv", "pl", "el", "hu", "ro", "sl"]),
+  weight:  new Set(["sv", "fi", "da"]),
+  beam:    new Set(["sv", "fi"]),
+  pool:    new Set(["sv", "fi"]),
+  wall:    new Set(["sv", "fi"]),
+  area:    new Set(["sv"]),
+};
+const isRedirected = (p, lang) => !!(p && PHASE3_REDIRECTED[p.id] && PHASE3_REDIRECTED[p.id].has(lang));
 const trG = (s, lang) => (lang==="en" || !G[s] || !G[s][lang]) ? s : G[s][lang];
 
 const HUB_H1 = { en:"Steel Rebar Calculator", es:"Calculadora de Acero Corrugado",
@@ -4152,7 +4171,8 @@ const siloOfCat = cat => SILOS.find(s => s.cat === cat);
 const siloOfId  = id  => siloOfCat(PAGES.find(p => p.id === id).cat);
 // House steel exists in English only; keep it out of locale listings so no
 // locale page links to a 404 locale house URL.
-const siloPages = (silo, lang) => PAGES.filter(p => p.cat === silo.cat && (lang === "en" || p.id !== "house"));
+// Phase 3: redirected locale pages are also kept out of every listing.
+const siloPages = (silo, lang) => PAGES.filter(p => p.cat === silo.cat && (lang === "en" || p.id !== "house") && !isRedirected(p, lang));
 
 /* Primary calculator destination for 301 redirects of each silo */
 const SILO_PRIMARY_CALC = {
@@ -4539,7 +4559,9 @@ function switchHref(curLang, targetLang, type, item){
 function altLinks(type, item){
   // Silo hubs exist in English only, so they carry no localized alternates
   const list = type === 'silo' ? LANGS.filter(l => l.code === 'en') : LANGS;
-  return list.map(l => {
+  // Phase 3: never emit a hreflang alternate to a redirected locale page.
+  const visible = list.filter(l => !(type === 'page' && isRedirected(item, l.code)));
+  return visible.map(l => {
     let slug;
     if (type === 'index') slug = 'index';
     else if (type === 'page') slug = pageSlug(item, l.code);
@@ -4570,7 +4592,7 @@ function langSwitch(curLang, type, item){
   const cur = LANGS.find(l=>l.code===curLang);
   return `<details class="lang-dropdown">
       <summary>🌐 ${cur.label} <span class="caret">▾</span></summary>
-      <div class="lang-menu">${LANGS.map(l=>`<a class="lang${l.code===curLang?' active':''}" hreflang="${l.code}" href="${switchHref(curLang, l.code, type, item)}">${l.name}</a>`).join("")}</div>
+      <div class="lang-menu">${LANGS.filter(l => !(type === 'page' && isRedirected(item, l.code))).map(l=>`<a class="lang${l.code===curLang?' active':''}" hreflang="${l.code}" href="${switchHref(curLang, l.code, type, item)}">${l.name}</a>`).join("")}</div>
     </details>`;
 }
 
@@ -4638,7 +4660,7 @@ function footer(lang){
 function renderToolShell(lang, activeCalcId){
   const activePage = PAGES.find(p => p.id === activeCalcId);
   const cats = {};
-  PAGES.forEach(p => { if (p.id === "house" && lang !== "en") return; (cats[p.cat] ||= []).push(p); });
+  PAGES.forEach(p => { if (p.id === "house" && lang !== "en") return; if (isRedirected(p, lang)) return; (cats[p.cat] ||= []).push(p); });
   const tabsHtml = Object.entries(cats).map(([cat, items]) => {
     const isCatActive = activeCalcId && items.some(p => p.id === activeCalcId);
     const catTitle = trG(cat, lang);
@@ -4703,7 +4725,7 @@ function relatedGrid(currentId, lang){
 function workflowGrid(currentId, lang){
   const companionIds = WORKFLOW_COMPANIONS[currentId] || [];
   if (!companionIds.length) return "";
-  const companionPages = companionIds.map(id => PAGES.find(p => p.id === id)).filter(Boolean);
+  const companionPages = companionIds.map(id => PAGES.find(p => p.id === id)).filter(p => p && !isRedirected(p, lang));
   
   const heading = WORKFLOW_HEADING[lang] || WORKFLOW_HEADING.en;
   const subtext = (lang === "en")
@@ -5084,7 +5106,7 @@ function renderHub(lang){
   const heroSub = (lang === "en") ? "Every rebar question a concrete job throws at you — how much steel a slab needs, what a bar schedule weighs, how long a lap splice has to be — solved by purpose-built calculators. Metric and imperial, IS 456 and ACI, instant results with no signup." : u.heroSub;
 
   const cats = {};
-  PAGES.forEach(p => { if (p.id === "house" && lang !== "en") return; (cats[p.cat] ||= []).push(p); });
+  PAGES.forEach(p => { if (p.id === "house" && lang !== "en") return; if (isRedirected(p, lang)) return; (cats[p.cat] ||= []).push(p); });
   const directory = Object.entries(cats).map(([cat, items]) => {
     return `
       <div class="dir-cat">
@@ -5284,6 +5306,9 @@ LANGS.forEach(l => {
     // House steel exists in English only; keep it out of locale maps so the
     // auto-redirect never sends a browser to a 404 locale house page.
     if (p.id === "house" && l.code !== "en") return;
+    // Phase 3: redirected pages have no live URL in that locale — keep them
+    // out of the map so client-side links never point at them.
+    if (isRedirected(p, l.code)) return;
     slugMapByLang[l.code][p.id] = pageSlug(p, l.code);
   });
 });
@@ -5349,25 +5374,29 @@ LANGS.forEach(l => {
     } else if (lang === "es" || lang === "de") {
       fs.writeFileSync(path.join(OUT, l.dir, curSiloSlug + ".html"), renderSilo(s, lang));
     } else {
+      // Phase 3: if this silo's primary calculator is redirected away in this
+      // language, point the silo URL straight at its EN twin instead of
+      // chaining through the deleted locale page.
+      const primaryDest = isRedirected(primaryPage, lang) ? `/${primaryPage.slug}` : `/${l.dir}/${primarySlug}`;
       redirects.push({
         source: `/${l.dir}/${curSiloSlug}`,
-        destination: `/${l.dir}/${primarySlug}`,
+        destination: primaryDest,
         permanent: true
       });
       redirects.push({
         source: `/${l.dir}/${curSiloSlug}.html`,
-        destination: `/${l.dir}/${primarySlug}`,
+        destination: primaryDest,
         permanent: true
       });
       if (curSiloSlug !== s.slug) {
         redirects.push({
           source: `/${l.dir}/${s.slug}`,
-          destination: `/${l.dir}/${primarySlug}`,
+          destination: primaryDest,
           permanent: true
         });
         redirects.push({
           source: `/${l.dir}/${s.slug}.html`,
-          destination: `/${l.dir}/${primarySlug}`,
+          destination: primaryDest,
           permanent: true
         });
       }
@@ -5376,6 +5405,33 @@ LANGS.forEach(l => {
 
   PAGES.forEach(p => {
     const slug = pageSlug(p, lang);
+    // Phase 3: this locale page 301s to its EN twin — do not generate it, and
+    // retire the old EN-slug -> locale-slug hop by pointing it at the EN twin
+    // too, so the EN slug under this locale directory never 404s.
+    if (isRedirected(p, lang)) {
+      if (slug === p.slug) throw new Error(`Phase 3: ${p.id} in ${lang} has the same slug as EN — redirect would loop`);
+      redirects.push({
+        source: `/${l.dir}/${slug}`,
+        destination: `/${p.slug}`,
+        permanent: true
+      });
+      redirects.push({
+        source: `/${l.dir}/${slug}.html`,
+        destination: `/${p.slug}`,
+        permanent: true
+      });
+      redirects.push({
+        source: `/${l.dir}/${p.slug}`,
+        destination: `/${p.slug}`,
+        permanent: true
+      });
+      redirects.push({
+        source: `/${l.dir}/${p.slug}.html`,
+        destination: `/${p.slug}`,
+        permanent: true
+      });
+      return;
+    }
     fs.writeFileSync(path.join(outDir, slug + ".html"), renderPage(p, lang));
     pageCount++;
     // Skip the EN-slug → locale-slug redirect when the locale slug is the
@@ -5531,7 +5587,9 @@ function renderSitemapUrl(type, item, lang, lastmod, changefreq, priority) {
 
   // Alternate links for every language in SITEMAP_LANGS
   // Silo hubs exist in English only, so they carry no localized alternates
-  const altLangs = type === "silo" ? SITEMAP_LANGS.filter(l => l === lang) : SITEMAP_LANGS;
+  // Phase 3: never list a redirected locale page as an alternate.
+  const altLangs = (type === "silo" ? SITEMAP_LANGS.filter(l => l === lang) : SITEMAP_LANGS)
+    .filter(l => !(type === "page" && isRedirected(item, l)));
   altLangs.forEach(l => {
     let href;
     if (type === "index") href = urlFor(l, "index");
@@ -5565,7 +5623,8 @@ function buildLanguageSitemapSection(code) {
     if (isEn || code === "es" || code === "de") chunks.push(renderSitemapUrl("silo", silo, code, today, "monthly", "0.8"));
 
     // Calculators belonging to this specific Category
-    const childPages = PAGES.filter(p => p.cat === silo.cat && (code === "en" || p.id !== "house"));
+    // Phase 3: redirected locale pages leave the sitemap entirely.
+    const childPages = PAGES.filter(p => p.cat === silo.cat && (code === "en" || p.id !== "house") && !isRedirected(p, code));
     childPages.forEach(p => {
       chunks.push(renderSitemapUrl("page", p, code, today, "yearly", pagePriority));
     });
@@ -5630,7 +5689,8 @@ fs.writeFileSync(path.join(OUT, "robots.txt"),
   'Sitemap: ' + SITE + '/sitemap.xml\n' +
   'Sitemap: ' + SITE + '/sitemap-en.xml\n');
 
-const totalSitemapUrls = (1 + PAGES.length) * SITEMAP_LANGS.length;
+const phase3Count = Object.values(PHASE3_REDIRECTED).reduce((n, s) => n + s.size, 0);
+const totalSitemapUrls = (1 + PAGES.length) * SITEMAP_LANGS.length - phase3Count;
 const enUrls = 1 + PAGES.length;
 console.log('Generated ' + LANGS.length + ' languages × (' + PAGES.length + ' pages + hub) = ' + (pageCount + LANGS.length) + ' HTML files');
 console.log('Sitemap Index: Generated sitemap.xml and sitemap_index.xml indexing ' + SITEMAP_LANGS.length + ' language sitemaps');
