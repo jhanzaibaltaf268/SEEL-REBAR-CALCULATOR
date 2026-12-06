@@ -52,19 +52,19 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Haken-, Biege- & Schnittlängen-Rechner","applicationCategory":"BusinessApplication","operatingSystem":"All","inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Haken- & Biege-Schnittlängen-Rechner: Schnittlänge aus gerader Länge, 9d-Haken und Biegeabzug berechnen. Beispiel: 3.000 mm, 12 mm, 2 Haken = 3.216 mm. Gratis.","author":{"@type":"Person","name":"Jhanzaib"},"dateModified":"2026-11-28"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie lang ist ein Haken bei Bewehrung?","acceptedAnswer":{"@type":"Answer","text":"Ein Standardhaken von 180° verlängert die Schnittlänge um das 9-Fache des Stabdurchmessers: 72 mm bei 8 mm, 90 mm bei 10 mm, 108 mm bei 12 mm, 144 mm bei 16 mm, 180 mm bei 20 mm. Zwei Haken (je einer pro Ende) verdoppeln den Wert. Beachten Sie: Das ist die Zugabe beim Schneiden — der Anrechnungswert, den ein Haken auf die Verankerungslänge anrechnet, ist ein anderer Wert (8d bei einem 90°-Haken)."}},{"@type":"Question","name":"Warum ziehen wir für Biegungen etwas ab?","acceptedAnswer":{"@type":"Answer","text":"Beim Biegen wird die Außenseite des Stabes gedehnt und die Innenseite gestaucht, sodass ein Stab, gemessen entlang seiner Außenflächen, länger wirkt, als der Stahl tatsächlich ist. Der Abzug nimmt diese Dehnung zurück: 1d je 45°-Biegung, 2d je 90°-Biegung, 3d je 135°-Biegung. Lässt man ihn weg, kommt jeder gebogene Stab zu lang heraus."}},{"@type":"Question","name":"Wie lautet die Formel für die Schnittlänge?","acceptedAnswer":{"@type":"Answer","text":"Schnittlänge = gerade Länge + (Haken × 9d) − (45°×1d + 90°×2d + 135°×3d). Die Rechner-Standards (3.000 mm, 12 mm, 2 Haken, keine Biegungen) ergeben 3.000 + 216 − 0 = 3.216 mm."}},{"@type":"Question","name":"Was ist der Unterschied zwischen einem Haken und einer Biegung?","acceptedAnswer":{"@type":"Answer","text":"Ein Haken ist eine Endverankerung: eine 180°-Umdrehung am Stabende, die den Schnitt um 9d verlängert. Eine Biegung ist eine Richtungsänderung entlang des Stabes, die nur einen Abzug bringt (1d–3d je nach Winkel) und nichts hinzufügt. Ein 180°-Ende zählt als Haken — addieren Sie niemals die 9d und ziehen Sie zusätzlich dafür ab."}},{"@type":"Question","name":"Wie viel beträgt ein 135°-Bügelhaken?","acceptedAnswer":{"@type":"Answer","text":"Das 10-Fache des Stabdurchmessers je Haken, nach erdbebengerechter Bewehrungspraxis (IS 13920) — nicht die 9d dieses Rechners. Geschlossene Bügel brauchen 135°-Haken, damit sie geschlossen bleiben, wenn Beton abplatzt. Verwenden Sie für geschlossene Bügel den Bügel-Rechner; die 9d hier gelten für Standard-Endhaken."}},{"@type":"Question","name":"Zählt ein Haken auf die Verankerungslänge an?","acceptedAnswer":{"@type":"Answer","text":"Ja, über seinen Anrechnungswert — nicht über die 9d-Schnittzugabe. IS 456 gibt 4d für 45°, 8d für 90°, 12d für 135° und 16d für eine U-Biegung an. Beispiel: Ein 12-mm-Stab Fe500 in Beton M25 braucht Ld = 582,59 mm, und ein 90°-Haken liefert 96 mm davon, sodass noch 486,59 mm gerade Länge bleiben. Ld selbst erhalten Sie aus dem Verankerungslängen-Rechner."}},{"@type":"Question","name":"Wie berechnet man die Schnittlänge eines L-Stabes?","acceptedAnswer":{"@type":"Answer","text":"Addieren Sie die beiden Schenkel und ziehen Sie eine 90°-Biegung ab: A + B − 2d. Für A 500 mm, B 800 mm, Stab 12 mm: 500 + 800 − 24 = 1.276 mm (1,276 m), Gewicht 1,13 kg bei 0,887 kg/m."}},{"@type":"Question","name":"Wie berechnet man ein abgebogenes Eisen?","acceptedAnswer":{"@type":"Answer","text":"Addieren Sie 0,42 × h je 45°-Abbiegung, wobei h = Plattendicke − obere Betondeckung − untere Betondeckung − Stabdurchmesser ist, und ziehen Sie dann die vier 45°-Biegungen ab (4d). Beispiel: 150 mm Platte, 25 mm Deckungen, 12 mm Stab → h = 88 mm, zwei Abbiegungen addieren 73,92 mm, abzüglich 48 mm Abzüge = 25,92 mm netto über der geraden Länge. Dieser Rechner hat keine Abbiegungs-Eingabe — addieren Sie den Wert von Hand und geben Sie die Abbiegungs-Biegungen nicht zusätzlich ein."}},{"@type":"Question","name":"Wie viele geschnittene Stäbe kommen aus einer 12-m-Handelslänge?","acceptedAnswer":{"@type":"Answer","text":"Teilen Sie 12.000 mm durch die Schnittlänge und runden Sie ab. Der 3.216-mm-Standardstab ergibt 3 je Stab (2.352 mm Reststück); das 4.724-mm-Beispiel ergibt 2 je Stab (2.552 mm Reststück). Bewahren Sie Reststücke für Abstandhalter, Distanzstücke und Dübel auf, und schlagen Sie 2,5–4 % Verschnitt auf die Nettosumme auf."}},{"@type":"Question","name":"Was kann dieser Rechner nicht?","acceptedAnswer":{"@type":"Answer","text":"Er zieht keine Betondeckung ab (geben Sie die Länge nach Abzug der Deckung ein), addiert keine Übergreifungen (verwenden Sie den Übergreifungslängen-Rechner), bildet keine abgebogenen Eisen und keine ACI-Hakengeometrie ab und verwendet nicht den 10d-Erdbebenhaken — geschlossene Bügel gehören in den Bügel-Rechner. Die Schnittlängen der Bügel berechnen Sie mit dem Bügel-Schnittlängen-Rechner."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"How to use","step":[{"@type":"HowToStep","position":1,"text":"Geben Sie die gerade Länge (Außenmaß) in mm ein — die Länge nach Abzug der Betondeckung von der Spannweite, nicht die volle Spannweite selbst."},{"@type":"HowToStep","position":2,"text":"Wählen Sie die Stabgröße."},{"@type":"HowToStep","position":3,"text":"Geben Sie die Anzahl der Haken (je 9d) und die Anzahl jeder Biegungsart ein — 45°, 90°, 135°."},{"@type":"HowToStep","position":4,"text":"Lesen Sie die Schnittlänge in mm und m ab, dazu die Hakenlänge und den Biegeabzug separat ausgewiesen."},{"@type":"HowToStep","position":5,"text":"Übertragen Sie das Ergebnis in die Stahlliste: Teilen Sie die 12-m-Handelslänge durch die Schnittlänge für die Stäbe je Stab, und addieren Sie Übergreifungen und Verschnitt vor der Bestellung."}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://steelrebarcalculator.com/de/"},{"@type":"ListItem","position":2,"name":"Bewehrungsführung","item":"https://steelrebarcalculator.com/de/bewehrungsfuehrung-rechner"},{"@type":"ListItem","position":3,"name":"Haken-, Biege- & Schnittlängen-Rechner","item":"https://steelrebarcalculator.com/de/haken-biege-schnittlaengen-rechner"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://steelrebarcalculator.com/de"},{"@type":"ListItem","position":2,"name":"Bewehrungsführung","item":"https://steelrebarcalculator.com/de/bewehrungsfuehrung-rechner"},{"@type":"ListItem","position":3,"name":"Haken-, Biege- & Schnittlängen-Rechner","item":"https://steelrebarcalculator.com/de/haken-biege-schnittlaengen-rechner"}]}</script>
 <link rel="stylesheet" href="../styles.css" />
 </head>
 <body data-page="hook">
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="/de/"><span class="brand-mark">▦</span>
+    <a class="brand" href="/de"><span class="brand-mark">▦</span>
       <span class="brand-text">Rebar<strong>Calc</strong></span></a>
     <nav class="top-nav">
-      <a href="/de/">Rechner</a>
-      <a href="/de/#charts">Gewichtstabelle</a>
-      <a href="/de/#faq">FAQ</a>
+      <a href="/de">Rechner</a>
+      <a href="/de#charts">Gewichtstabelle</a>
+      <a href="/de#faq">FAQ</a>
     </nav>
     <details class="lang-dropdown">
       <summary>🌐 DE <span class="caret">▾</span></summary>
@@ -72,7 +72,7 @@
     </details>
   </div>
 </header>
-<div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/de/">Startseite</a> <i>›</i> <a href="/de/bewehrungsfuehrung-rechner">Bewehrungsführung</a> <i>›</i> <span>Haken-, Biege- & Schnittlängen-Rechner</span></nav></div>
+<div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/de">Startseite</a> <i>›</i> <a href="/de/bewehrungsfuehrung-rechner">Bewehrungsführung</a> <i>›</i> <span>Haken-, Biege- & Schnittlängen-Rechner</span></nav></div>
 <section class="hero">
   <div class="wrap">
     <h1>Haken-, Biege- & Schnittlängen-Rechner</h1>
@@ -192,7 +192,7 @@
     <ol class="howto"><li>Geben Sie die gerade Länge (Außenmaß) in mm ein — die Länge nach Abzug der Betondeckung von der Spannweite, nicht die volle Spannweite selbst.</li><li>Wählen Sie die Stabgröße.</li><li>Geben Sie die Anzahl der Haken (je 9d) und die Anzahl jeder Biegungsart ein — 45°, 90°, 135°.</li><li>Lesen Sie die Schnittlänge in mm und m ab, dazu die Hakenlänge und den Biegeabzug separat ausgewiesen.</li><li>Übertragen Sie das Ergebnis in die Stahlliste: Teilen Sie die 12-m-Handelslänge durch die Schnittlänge für die Stäbe je Stab, und addieren Sie Übergreifungen und Verschnitt vor der Bestellung.</li></ol>
     <h3 id="formula">Formel</h3>
     <p class="formula-callout">Schnittlänge = gerade Länge + (Haken × 9d) − (45°×1d + 90°×2d + 135°×3d).</p>
-    <p><a href="/de/#charts">Vollständige Gewichtstabelle ansehen (kg/m & lb/ft) →</a></p>
+    <p><a href="/de#charts">Vollständige Gewichtstabelle ansehen (kg/m & lb/ft) →</a></p>
   </section>
 <section class="content-block"><h3>Die Formel, erklärt</h3>
     <p>Die Schnittlänge ist die Länge des geraden Stabes, die Sie <em>vor</em> dem Biegen schneiden — nicht
@@ -466,14 +466,14 @@
     </div>
     <div class="footer-bottom">
       <div class="footer-brand">
-        <a class="brand" href="/de/"><span class="brand-mark">▦</span>
+        <a class="brand" href="/de"><span class="brand-mark">▦</span>
           <span class="brand-text">Rebar<strong>Calc</strong></span></a>
         <p><strong>Rebar Calculator</strong> — kostenlose Tools für Bewehrungsgewicht, Mengen und Verlegung.</p>
       </div>
       <div class="footer-quick-links">
-        <a href="/de/">Rechner</a>
-        <a href="/de/#charts">Gewichtstabelle</a>
-        <a href="/de/#faq">FAQ</a><a href="/de/stahlrohr-gewicht-rechner">Stahlrohr Gewicht Rechner</a><a href="/de/metall-gewicht-rechner">Metall Gewicht Rechner</a>
+        <a href="/de">Rechner</a>
+        <a href="/de#charts">Gewichtstabelle</a>
+        <a href="/de#faq">FAQ</a><a href="/de/stahlrohr-gewicht-rechner">Stahlrohr Gewicht Rechner</a><a href="/de/metall-gewicht-rechner">Metall Gewicht Rechner</a>
       </div>
       <p class="muted">Ergebnisse sind unverbindliche Schätzungen. Mit Ihren Plänen und der Bemessungsnorm prüfen.</p>
     </div>
