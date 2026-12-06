@@ -667,10 +667,10 @@ function langRedirectTarget(){
   var calcId = (typeof window !== "undefined" && window.PAGE_CALC) || null;
   var target = null;
   if (calcId && SLUGS.de && SLUGS.de[calcId]) target = "/de/" + SLUGS.de[calcId];
-  else if (isHome) target = "/de/";
+  else if (isHome) target = "/de";
   else return null;
   var fromGerman = false;
-  try { fromGerman = (document.referrer || "").indexOf(window.location.origin + "/de/") === 0; } catch (e) {}
+  try { var ref = document.referrer || ""; fromGerman = ref === window.location.origin + "/de" || ref.indexOf(window.location.origin + "/de/") === 0; } catch (e) {}
   var done = false;
   try { done = window.localStorage.getItem("rebar-lang-redirect") === "done"; } catch (e) {}
   if (fromGerman && !done) { try { window.localStorage.setItem("rebar-lang-redirect", "done"); } catch (e) {} }
