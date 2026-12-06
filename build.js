@@ -4565,14 +4565,14 @@ function siloHref(silo, lang) {
 }
 
 function homeHref(lang) {
-  return lang === "en" ? "/" : `/${dirOf(lang)}/`;
+  return lang === "en" ? "/" : `/${dirOf(lang)}`;
 }
 
 /* ---------- URL + path helpers ---------- */
 const dirOf = lang => LANGS.find(l=>l.code===lang).dir;
 function urlFor(lang, slug){
   const prefix = lang==="en" ? "" : "/"+dirOf(lang);
-  return slug==="index" ? SITE+prefix+"/" : SITE+prefix+"/"+slug;
+  return slug==="index" ? (lang==="en" ? SITE+"/" : SITE+prefix) : SITE+prefix+"/"+slug;
 }
 function switchHref(curLang, targetLang, type, item){
   if (type === 'index') return homeHref(targetLang);
