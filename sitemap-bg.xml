@@ -5,24 +5,24 @@
   <!-- ============================================================ -->
   <!-- Main Hub / Homepage (bg) -->
   <url>
-    <loc>https://steelrebarcalculator.com/bg/</loc>
+    <loc>https://steelrebarcalculator.com/bg</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://steelrebarcalculator.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://steelrebarcalculator.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://steelrebarcalculator.com/fr/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://steelrebarcalculator.com/de/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://steelrebarcalculator.com/it/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://steelrebarcalculator.com/pt/"/>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://steelrebarcalculator.com/nl/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://steelrebarcalculator.com/pl/"/>
-    <xhtml:link rel="alternate" hreflang="sv" href="https://steelrebarcalculator.com/sv/"/>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://steelrebarcalculator.com/cs/"/>
-    <xhtml:link rel="alternate" hreflang="da" href="https://steelrebarcalculator.com/da/"/>
-    <xhtml:link rel="alternate" hreflang="el" href="https://steelrebarcalculator.com/el/"/>
-    <xhtml:link rel="alternate" hreflang="fi" href="https://steelrebarcalculator.com/fi/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://steelrebarcalculator.com/bg/"/>
-    <xhtml:link rel="alternate" hreflang="hr" href="https://steelrebarcalculator.com/hr/"/>
-    <xhtml:link rel="alternate" hreflang="sk" href="https://steelrebarcalculator.com/sk/"/>
-    <xhtml:link rel="alternate" hreflang="sl" href="https://steelrebarcalculator.com/sl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://steelrebarcalculator.com/es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://steelrebarcalculator.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://steelrebarcalculator.com/de"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://steelrebarcalculator.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://steelrebarcalculator.com/pt"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://steelrebarcalculator.com/nl"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://steelrebarcalculator.com/pl"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://steelrebarcalculator.com/sv"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://steelrebarcalculator.com/cs"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://steelrebarcalculator.com/da"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://steelrebarcalculator.com/el"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://steelrebarcalculator.com/fi"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://steelrebarcalculator.com/bg"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://steelrebarcalculator.com/hr"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://steelrebarcalculator.com/sk"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://steelrebarcalculator.com/sl"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://steelrebarcalculator.com/"/>
   </url>
 
